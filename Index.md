@@ -9,6 +9,6 @@ Currently dlib contains the following packages:
 * dlib.xml - lightweight XML parser (only reading, only Unicode)
 
 Philosophy behind the project:
-* dlib is not "all-in-one" mega-library to include everything one can ever need. We include only standard functionality that is commonly used along different kinds of applications, not domain-specific stuff;
+* dlib is not "all-in-one" mega-library to include everything one can ever need. We include only standard functionality that is commonly used among different kinds of applications, not domain-specific stuff;
 * No dependencies, third-party libraries, bindings, wrappers, whatsoever. No one likes dependencies. We keep it self-sufficient to make usage, shipping and maintenance easier;
 * [to be continued...]
