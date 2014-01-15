@@ -1,0 +1,14 @@
+dlib is a growing collection of native D language libraries useful for various higher-level projects - such as game engines, rendering pipelines and multimedia applications.
+
+Currently dlib contains the following packages:
+* dlib.core - standard algorithms, data structures, useful templates, etc.
+* dlib.functional - some functional programming idioms (HOFs, combiners, quantifiers, etc.)
+* dlib.math - linear algebra and numerical analysis (vectors, matrices, quaternions, etc.)
+* dlib.geometry - computational geometry (ray casting, primitives, intersection, etc.)
+* dlib.image - image processing (filters, color correction, FFT, graphics formats I/O, support for 8 and 16-bit RGBA buffers and floating point operations)
+* dlib.xml - lightweight XML parser (only reading, only Unicode)
+
+Philosophy behind the project:
+* dlib is not "all-in-one" mega-library to include everything one can ever need. We include only standard functionality that is commonly used along different kinds of applications, not domain-specific stuff;
+* No dependencies, third-party libraries, bindings, wrappers, whatsoever. No one likes dependencies. We keep it self-sufficient to make usage, shipping and maintenance easier;
+* <to be continued...>
