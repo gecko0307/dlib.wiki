@@ -3,7 +3,7 @@ dlib is a growing collection of native D language libraries useful for various h
 Currently dlib contains the following packages:
 * dlib.core - standard algorithms, data structures, useful templates, etc.
 * dlib.functional - some functional programming idioms (HOFs, combiners, quantifiers, etc.)
-* dlib.math - linear algebra and numerical analysis (vectors, matrices, quaternions, etc.)
+* [[dlib.math|dlib.math]] - linear algebra and numerical analysis (vectors, matrices, quaternions, etc.)
 * dlib.geometry - computational geometry (ray casting, primitives, intersection, etc.)
 * [[dlib.image|dlib.image]] - image processing (filters, color correction, FFT, graphics formats I/O, support for 8 and 16-bit RGBA buffers and floating point operations)
 * dlib.xml - lightweight XML parser (only reading, only Unicode)
