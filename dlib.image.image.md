@@ -1,3 +1,15 @@
+### PixelFormat
+An enum that holds supported pixel formats:
+* `PixelFormat.L8` - 8-bit luminance
+* `PixelFormat.LA8` - 8-bit luminance/alpha
+* `PixelFormat.RGB8` - 8-bit RGB
+* `PixelFormat.RGBA8` - 8-bit RGBA
+* `PixelFormat.L16` - 16-bit luminance
+* `PixelFormat.LA16` - 16-bit luminance/alpha
+* `PixelFormat.RGB16` - 16-bit RGB
+* `PixelFormat.RGBA16` - 16-bit RGBA
+* `PixelFormat.RGBA_FLOAT` - 32-bit floating point RGBA
+
 ### class SuperImage
 Defines generalized interface of an image that abstracts from specific pixel format. It is recommended to use SuperImage when implementing new filters.
 
@@ -25,3 +37,24 @@ Operators:
 
 * `Color4f opIndex(int x, int y)` - read a pixel with square bracket syntax (e.g. `color = img[x, y]`)
 * `Color4f opIndexAssign(Color4f c, int x, int y)` - write a pixel with square bracket syntax (e.g. `img[x, y] = color`)
+
+### class Image
+A class template that derives from SuperImage and implements a corresponding image type for each integer pixel format:
+* `Image!(PixelFormat.L8)` - aliased as `ImageL8`
+* `Image!(PixelFormat.LA8)` - `ImageLA8`
+* `Image!(PixelFormat.RGB8)` - `ImageRGB8`
+* `Image!(PixelFormat.RGBA8)` - `ImageRGBA8`
+* `Image!(PixelFormat.L16)` - `ImageL16`
+* `Image!(PixelFormat.LA16)` - `ImageLA16`
+* `Image!(PixelFormat.RGB16)` - `ImageRGB16`
+* `Image!(PixelFormat.RGBA16)` - `ImageRGBA16`
+
+### Free functions
+
+* `SuperImage image(uint w, uint h, uint channels = 3, uint bitDepth = 8)` - all-in-one image factory function
+* `T convert(T)(SuperImage img)` - Convert image to specified pixel format. T stands for image type (e.g. `ImageRGB8`, `ImageRGBA16` etc.)
+
+### Free functions
+
+* `SuperImage image(uint w, uint h, uint channels = 3, uint bitDepth = 8)` - all-in-one image factory function
+* `T convert(T)(SuperImage img)` - Convert image to specified pixel format. T stands for image type (e.g. `ImageRGB8`, `ImageRGBA16` etc.)
