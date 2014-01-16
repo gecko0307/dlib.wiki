@@ -11,4 +11,5 @@ Currently dlib contains the following packages:
 ### Philosophy behind the project
 * dlib is not "all-in-one" mega-library to include everything one can ever need. We include only standard functionality that is commonly used among different kinds of applications, not domain-specific stuff;
 * No dependencies, third-party libraries, bindings, wrappers, whatsoever. No one likes dependencies. We keep it self-sufficient to make usage, shipping and maintenance easier;
+* dlib avoids dynamic memory allocation where possible. Majority of functions are meant to be usable in real-time applications. Let's write fast and economic code!
 * [to be continued...]
