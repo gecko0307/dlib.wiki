@@ -5,7 +5,6 @@ dlib.image is most well-suited for computer scientist's everyday image manipulat
 ### Usage example
 Fill image with a color in HSV colorspace:
 ```d
-import std.stdio;
 import dlib.image;
 
 SuperImage fillHSV(
