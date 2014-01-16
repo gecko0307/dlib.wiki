@@ -4,21 +4,26 @@ dlib.image is most well-suited for computer scientist's everyday image manipulat
 
 ### Usage example
 ```d
-    import std.stdio;
-    import dlib.image;
+import std.stdio;
+import dlib.image;
 
-    SuperImage fillByHSVColor(SuperImage img)
+SuperImage fillHSV(
+    SuperImage img,
+    float h,
+    float s,
+    float v,
+    float a = 1.0f)
+{
+    foreach(x; img.row)
+    foreach(y; img.col)
     {
-        foreach(x; img.row)
-        foreach(y; img.col)
-        {
-            img[x, y] = hsv(180.0f, 1.0f, 0.4f);
-        }
-        return img;
+        img[x, y] = hsv(h, s, v, a);
     }
+    return img;
+}
 
-    void main()
-    {
-        image(100, 100).fillByHSVColor.savePNG("test.png");
-    }
+void main()
+{
+    image(100, 100).fillHSV(180.0f, 1.0f, 0.4f).savePNG("test.png");
+}
 ```
