@@ -12,4 +12,6 @@ Currently dlib contains the following packages:
 * dlib is not "all-in-one" mega-library to include everything one can ever need. We include only standard functionality that is commonly used among different kinds of applications, not domain-specific stuff;
 * No dependencies, third-party libraries, bindings, wrappers, whatsoever. No one likes dependencies. We keep it self-sufficient to make usage, shipping and maintenance easier;
 * dlib avoids dynamic memory allocation where possible. Majority of functions are meant to be usable in real-time applications. Let's write fast and economic code!
+* functionality should not only be easy to use, but also easy to extend. Build your own logics on top of dlib classes;
+* we don't provide any build scripts or makefiles (except DUB metadata). All of those suck when it comes to portability. So it is up to you how to compile dlib - use either DUB or your own favourite build tool.
 * [to be continued...]
