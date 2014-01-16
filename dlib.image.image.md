@@ -1,3 +1,5 @@
+A [[dlib.image]] module that implements raster image classes. Note that floating point image class is defined in a separate module, [[dlib.hdri]].
+
 ### PixelFormat
 An enum that holds supported pixel formats:
 * `PixelFormat.L8` - 8-bit luminance
