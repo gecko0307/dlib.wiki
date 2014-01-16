@@ -40,6 +40,17 @@ Operators:
 * `Color4f opIndex(int x, int y)` - read a pixel with square bracket syntax (e.g. `color = img[x, y]`)
 * `Color4f opIndexAssign(Color4f c, int x, int y)` - write a pixel with square bracket syntax (e.g. `img[x, y] = color`)
 
+Usage example:
+
+```d
+/* 
+ * Create an image using a factory
+ * and draw a red pixel at position 100, 100
+ */
+SuperImage img = image(320, 240);
+img[100, 100] = Color4f(1.0f, 0.0f, 0.0f);
+```
+
 ### class Image
 A class template that derives from SuperImage and implements a corresponding image type for each integer pixel format:
 * `Image!(PixelFormat.L8)` - aliased as `ImageL8`
