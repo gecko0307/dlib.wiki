@@ -53,8 +53,3 @@ A class template that derives from SuperImage and implements a corresponding ima
 
 * `SuperImage image(uint w, uint h, uint channels = 3, uint bitDepth = 8)` - all-in-one image factory function
 * `T convert(T)(SuperImage img)` - Convert image to specified pixel format. T stands for image type (e.g. `ImageRGB8`, `ImageRGBA16` etc.)
-
-### Free functions
-
-* `SuperImage image(uint w, uint h, uint channels = 3, uint bitDepth = 8)` - all-in-one image factory function
-* `T convert(T)(SuperImage img)` - Convert image to specified pixel format. T stands for image type (e.g. `ImageRGB8`, `ImageRGBA16` etc.)
