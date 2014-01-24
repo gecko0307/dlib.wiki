@@ -13,5 +13,5 @@ Currently dlib contains the following packages:
 * No dependencies, third-party libraries, bindings, wrappers, whatsoever. No one likes dependencies. We keep it self-sufficient to make usage, shipping and maintenance easier;
 * Internal dependency between modules are minimal. If you don't need something (for example, dlib.image or dlib.xml), you can throw it out;
 * dlib avoids dynamic memory allocation where possible. Majority of functions are meant to be usable in real-time applications. Let's write fast and economic code!
-* we intentionally don't provide any build scripts or makefiles (except DUB metadata). All of those suck when it comes to portability. So it is up to you how to compile dlib - use either DUB or your own favourite build tool.
+* we intentionally don't provide any build scripts or makefiles (except DUB file, which is somewhat standard for D programs nowadays). All of those suck when it comes to portability. So it is up to you how to compile dlib - use either DUB or your own favourite build tool.
 * [to be continued...]
