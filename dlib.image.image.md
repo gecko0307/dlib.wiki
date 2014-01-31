@@ -1,4 +1,4 @@
-A [[dlib.image]] module that implements raster image classes. Note that floating point image class is defined in a separate module, [[dlib.image.hdri]].
+This module implements raster image classes. Note that floating point image class is defined in a separate module, [[dlib.image.hdri]].
 
 ### PixelFormat
 An enum that holds supported pixel formats:
