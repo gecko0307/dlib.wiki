@@ -9,7 +9,7 @@ Currently dlib contains the following packages:
 * dlib.xml - lightweight XML parser (only reading, only Unicode)
 
 ### Philosophy behind the project
-* dlib is not "all-in-one" mega-library to include everything one can ever need. We include only standard functionality that is commonly used among different kinds of applications, not domain-specific stuff;
+* dlib is not "all-in-one" mega-library to include everything one can ever need. We include only standard functionality that is commonly used among different kinds of applications, not domain-specific stuff. We don't intend to turn dlib into sort of Boost clone;
 * No dependencies, third-party libraries, bindings, wrappers, whatsoever. No one likes dependencies. We keep it self-sufficient to make usage, shipping and maintenance easier;
 * Internal dependency between modules is minimal. If you don't need something (for example, dlib.image or dlib.xml), you can throw it out;
 * dlib avoids dynamic memory allocation where possible. Majority of functions are meant to be usable in real-time applications. Let's write fast and economic code!
