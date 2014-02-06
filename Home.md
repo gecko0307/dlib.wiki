@@ -18,6 +18,8 @@ It is hard to tell exactly what dlib is, but much easier to list what it isn't:
 
 Our general principle is the following: if some concept is well-defined and has a main time-proven way of implementation, then this concept is considered "common" and could be included to dlib. If, on the contrary, something has no "right way" of doing it, then it considered "not common". In this case everyone should be free to experiment and make their own decisions - dlib will stay away from that.
 
+In short, dlib doesn't force arguable things.
+
 We also adhere the following ideas:
 * No dependencies, third-party libraries, bindings, wrappers, whatsoever. No one likes dependencies. We keep it self-sufficient to make usage, shipping and maintenance easier;
 * Internal dependency between modules is minimal. If you don't need something (for example, dlib.image or dlib.xml), you can throw it out;
