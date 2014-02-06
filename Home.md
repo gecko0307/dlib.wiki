@@ -14,6 +14,7 @@ It is hard to tell exactly what dlib is, but much easier to list what it isn't:
 * dlib is not a complete application development framework. It won't include UI, window management, input handling, event system and all. Because there are already enought mature and useable UI toolkits;
 * dlib is not "all-in-one" mega-library to include everything one can ever need, nor it is a "second standard library" a la Boost. We include only standard functionality that is commonly used among different kinds of applications, not low-level or domain-specific stuff;
 * dlib is not a game engine. Instead, it provides functionality for building one;
+* dlib is not an experimenting ground. We don't invent new ideas, we only make efficient and useable implementations.
 
 Our general principle is the following: if some concept is well-defined and has a main time-proven way of implementation, then this concept is considered "common" and could be included to dlib. If, on the contrary, something has no "right way" of doing it, then it considered not "common". In this case everyone should be free to experiment and make their own decisions - dlib will stay away from that.
 
