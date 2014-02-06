@@ -16,7 +16,7 @@ It is hard to tell exactly what dlib is, but much easier to list what it isn't:
 * dlib is not a game engine. Instead, it provides functionality for building one;
 * dlib is not an experimenting ground. We don't invent new ideas, we only make efficient and useable implementations.
 
-Our general principle is the following: if some concept is well-defined and has a main time-proven way of implementation, then this concept is considered "common" and could be included to dlib. If, on the contrary, something has no "right way" of doing it, then it considered not "common". In this case everyone should be free to experiment and make their own decisions - dlib will stay away from that.
+Our general principle is the following: if some concept is well-defined and has a main time-proven way of implementation, then this concept is considered "common" and could be included to dlib. If, on the contrary, something has no "right way" of doing it, then it considered "not common". In this case everyone should be free to experiment and make their own decisions - dlib will stay away from that.
 
 We also adhere the following ideas:
 * No dependencies, third-party libraries, bindings, wrappers, whatsoever. No one likes dependencies. We keep it self-sufficient to make usage, shipping and maintenance easier;
