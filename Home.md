@@ -2,16 +2,24 @@ dlib is a growing collection of native D language libraries useful for various h
 
 Currently dlib contains the following packages:
 * dlib.core - standard algorithms, data structures, useful templates, etc.
+* dlib.filesystem - abstract FS interface and its implementations for Windows and POSIX filesystems
 * dlib.functional - some functional programming idioms (HOFs, combiners, quantifiers, etc.)
 * [[dlib.math|dlib.math]] - linear algebra and numerical analysis (vectors, matrices, quaternions, etc.)
 * dlib.geometry - computational geometry (ray casting, primitives, intersection, etc.)
-* [[dlib.image|dlib.image]] - image processing (filters, color correction, FFT, graphics formats I/O, support for 8 and 16-bit RGBA buffers and floating point operations)
+* [[dlib.image|dlib.image]] - image processing (filters, color correction, FFT, HDRI, graphics formats I/O, support for 8 and 16-bit RGBA buffers and floating point operations)
 * dlib.xml - lightweight XML parser (only reading, only Unicode)
 
 ### Philosophy behind the project
-* dlib is not "all-in-one" mega-library to include everything one can ever need. We include only standard functionality that is commonly used among different kinds of applications, not domain-specific stuff. We don't intend to turn dlib into sort of Boost clone;
+It is hard to tell exactly what dlib is, but much easier to list what it isn't:
+* dlib is not a complete application development framework. It won't include UI, window management, input handling, event system and all. Because there are already enought mature and useable UI toolkits;
+* dlib is not "all-in-one" mega-library to include everything one can ever need, nor it is a "second standard library" a la Boost. We include only standard functionality that is commonly used among different kinds of applications, not low-level or domain-specific stuff;
+* dlib is not a game engine. Instead, it provides functionality for building one;
+
+Our general principle is the following: if some concept is well-defined and has a main time-proven way of implementation, then this concept is considered "common" and could be included to dlib. If, on the contrary, something has no "right way" of doing it, then it considered not "common". In this case everyone should be free to experiment and make their own decisions - dlib will stay away from that.
+
+We also adhere the following ideas:
 * No dependencies, third-party libraries, bindings, wrappers, whatsoever. No one likes dependencies. We keep it self-sufficient to make usage, shipping and maintenance easier;
 * Internal dependency between modules is minimal. If you don't need something (for example, dlib.image or dlib.xml), you can throw it out;
 * dlib avoids dynamic memory allocation where possible. Majority of functions are meant to be usable in real-time applications. Let's write fast and economic code!
-* we intentionally don't provide any build scripts or makefiles (except DUB file, which is somewhat standard for D programs nowadays). All of those suck when it comes to portability. So it is up to you how to compile dlib - use either DUB or your own favourite build tool.
+* We intentionally don't provide any build scripts or makefiles (except DUB file, which is somewhat standard for D programs nowadays). All of those suck when it comes to portability. So it is up to you how to compile dlib - use either DUB or your own favourite build tool.
 * [to be continued...]
