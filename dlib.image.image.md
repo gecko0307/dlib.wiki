@@ -31,7 +31,7 @@ Properties:
 Methods:
 
 * `SuperImage dup()` - create a copy of the image
-* `SuperImage createSameFormat(uint w, uint h)` - create an image of the same format and with specified width and height
+* `SuperImage createSameFormat(uint w, uint h)` - create a blank image of the same format and with specified width and height
 * `void updateProgress()` - make one processing step (increase `progress`)
 * `void resetProgress()` - reset `progress` to 0
 
