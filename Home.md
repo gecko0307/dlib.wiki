@@ -26,3 +26,11 @@ We also adhere the following ideas:
 * dlib avoids dynamic memory allocation where possible. Majority of functions are meant to be usable in real-time applications. Let's write fast and economic code!
 * We intentionally don't provide any build scripts or makefiles (except DUB file, which is somewhat standard for D programs nowadays). All of those suck when it comes to portability. So it is up to you how to compile dlib - use either DUB or your own favourite build tool.
 * [to be continued...]
+
+### Issue tracker
+On GitHub issue tracker, we use several our own labels to mark bugs and improvements:
+* Breaking change. This is self-descriptive: an improvement that breaks backward compatibility;
+* Bug. A bug that should be fixed without API change;
+* Enhancement. A non-breaking improvement of existing functionality (e.g. optimization);
+* Missing. Appears when existing functionality is removed due to regressions and needs to be rewritten;
+* New functionality. Self-descriptive: a new functionality request.
