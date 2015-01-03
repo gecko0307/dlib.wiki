@@ -29,9 +29,9 @@ We also adhere the following ideas:
 * [to be continued...]
 
 ### Issue tracker
-On GitHub issue tracker, we use several our own labels to mark bugs and improvements:
+On GitHub issue tracker, we use several labels to mark bugs and improvements:
 * Breaking change. This is self-descriptive: an improvement that breaks backward compatibility;
 * Bug. A bug that should be fixed without API change;
-* Enhancement. A non-breaking improvement of existing functionality (e.g. optimization);
-* Missing. Appears when existing functionality is removed due to regressions and needs to be rewritten;
+* Enhancement. A non-breaking improvement of existing functionality (e.g. optimization or a new feature);
+* Missing. Appears when existing functionality is removed due to regressions and needs to be rewritten, or when some implementation is not complete;
 * New functionality. Self-descriptive: a new functionality request.
