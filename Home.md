@@ -24,9 +24,21 @@ In short, dlib doesn't force arguable things.
 We also adhere the following ideas:
 * No dependencies, third-party libraries, bindings, wrappers, whatsoever. No one likes dependencies. We keep it self-sufficient to make usage, shipping and maintenance easier;
 * Internal dependency between modules is minimal. If you don't need something (for example, dlib.image or dlib.xml), you can throw it out;
-* dlib avoids dynamic memory allocation where possible. Majority of functions are meant to be usable in real-time applications. Let's write fast and economic code!
+* dlib avoids dynamic memory allocation where possible. Read below about our memory management policy.
 * We intentionally don't provide any build scripts or makefiles (except DUB file, which is somewhat standard for D programs nowadays). All of those suck when it comes to portability. So it is up to you how to compile dlib - use either DUB or your own favourite build tool.
 * [to be continued...]
+
+### Memory Management
+A large effort is recently being made to lessen GC usage in dlib. The main policy is to make the user responsible for memory allocation, not the library. All necessary internal allocations must avoid using GC and instead should use dlib.core.memory routines (which are, in turn, based on standard C malloc/free).
+
+This task is still far from being complete, so dlib is only partially GC-free. The following is a list of modules that support manual memory management:
+* dlib.math originally avoids GC usage, being designed for real-time application purposes
+* dlib.geometry is partially GC-free (full code audit haven't been done yet, use with care)
+* dlib.container.bst, dlib.container.aarray now use MMM and don't support GC
+* dlib.filesystem and dlib.image.image allows GC-free implementations of their interfaces
+* dlib.image.io - all image decoders are internally GC-free
+
+First-place candidates for memory related refactoring are dlib.xml and most part of dlib.image (filtering etc.). Also we need built-in GC-free SuperImage, FileSystem and file I/O streams.
 
 ### Issue tracker
 On GitHub issue tracker, we use several labels to mark bugs and improvements:
