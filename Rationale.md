@@ -6,5 +6,3 @@ Though dlib itself is clearly not a game engine or scientific platform akin to M
 * dlib follows the idea of generalization. Specialized image loading libraries usually are file-based, and dlib's I/O capabilities are all stream-based. This yields necessity to include stream library and filesystem abstraction as a core part of the project. The same is true for memory management: major part of dlib utilizes dynamic memory allocation, and relying on GC for that is not the best idea for performance-critical tasks, so we decided to abstract memory allocations as much as possible (though work on this is still incomplete). In fact, dlib is the only known D library that includes fully GC-free image decoding. Memory-related functionality makes dlib a great base to build GC-free applications.
 
 * dlib is not a single general purpose library of its kind: there is [a project with the same name](http://dlib.net) in C++ world, that includes numerical algorithms, image processing, data compression, threading, networking, XML, GUI and much more. We, of course, hadn't heard about it when started dlib, otherwise we would have choosen another name.
-
-* [to be continued...]
