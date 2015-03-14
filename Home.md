@@ -14,8 +14,8 @@ Currently dlib contains the following packages:
 Why dlib? Read the [Rationale](https://github.com/gecko0307/dlib/wiki/Rationale).
 
 It is hard to tell exactly what dlib is, but much easier to list what it isn't:
-* dlib is not a complete application development framework. It won't include UI, window management, input handling, event system and all. Because there are already enought mature and useable UI toolkits;
-* dlib is not "all-in-one" mega-library to include everything one can ever need, nor it is a "second standard library" a la Boost. We include only standard functionality that is commonly used among different kinds of applications, not low-level or domain-specific stuff;
+* dlib is not a complete application development framework. It won't include GUI, window management, input handling, event system and so on, because there are already enought mature and useable GUI toolkits;
+* dlib is not a "second standard library". We try to keep Phobos dependency low, but making dlib fully replace the standard library is not our goal;
 * dlib is not a game engine. Instead, it provides functionality for building one;
 * dlib is not an experimenting ground. We don't invent new ideas, we only make efficient and useable implementations.
 
