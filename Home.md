@@ -9,6 +9,7 @@ Currently dlib contains the following packages:
 * [[dlib.geometry|dlib.geometry]] - computational geometry (ray casting, primitives, intersection, etc.)
 * [[dlib.image|dlib.image]] - image processing (filters, color correction, FFT, HDRI, graphics formats I/O, support for 8 and 16-bit RGBA buffers and floating point operations)
 * dlib.xml - lightweight XML parser (supports UTF-8)
+* dlib.coding - data encryption and compression algorithms
 
 ### Philosophy behind the project
 Why dlib? Read the [Rationale](https://github.com/gecko0307/dlib/wiki/Rationale).
