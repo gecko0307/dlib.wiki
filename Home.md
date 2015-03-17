@@ -3,7 +3,7 @@ dlib is a growing collection of native D language libraries that implement commo
 Currently dlib contains the following packages:
 * dlib.core - modules that are widely used by other packages
 * dlib.container - containers and data structures
-* dlib.filesystem - abstract FS interface and it's implementations for Windows and POSIX filesystems
+* dlib.filesystem - abstract FS interface and its implementations for Windows and POSIX filesystems
 * dlib.functional - some functional programming idioms (HOFs, combiners, quantifiers, etc.)
 * [[dlib.math|dlib.math]] - linear algebra and numerical analysis (vectors, matrices, quaternions, etc.)
 * [[dlib.geometry|dlib.geometry]] - computational geometry (ray casting, primitives, intersection, etc.)
