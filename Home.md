@@ -41,7 +41,7 @@ This task is still far from being complete, so dlib is only partially GC-free. T
 * dlib.filesystem and dlib.image.image allow GC-free implementations of their interfaces
 * dlib.image.io - all image decoders are internally GC-free
 
-First-place candidates for memory related refactoring are dlib.xml and most part of dlib.image (filtering etc.). Also we need built-in GC-free SuperImage, FileSystem and file I/O streams.
+First-place candidates for memory related refactoring are dlib.xml and most part of dlib.image (filtering etc.)
 
 ### Issue tracker
 On GitHub issue tracker, we use several labels to mark bugs and improvements:
