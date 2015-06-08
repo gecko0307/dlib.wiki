@@ -38,8 +38,8 @@ This task is still far from being complete, so dlib is only partially GC-free. T
 * dlib.math originally avoids GC usage, being designed for real-time application purposes
 * dlib.geometry is partially GC-free (full code audit haven't been done yet, use with care)
 * dlib.container.bst, dlib.container.aarray now use MMM and don't support GC
-* dlib.filesystem and dlib.image.image allow GC-free implementations of their interfaces
-* dlib.image.io - all image decoders are internally GC-free
+* dlib.filesystem has GC-free implementations of its interfaces (dlib.filesystem.stdfs)
+* dlib.image is partially GC-free (there are UnmanagedImage class and fully GC-free image decoders)
 
 First-place candidates for memory related refactoring are dlib.xml and most part of dlib.image (filtering etc.)
 
