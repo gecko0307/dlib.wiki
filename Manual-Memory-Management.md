@@ -20,7 +20,7 @@ int[] arr = New!(int[])(100);
 assert(arr.length == 100);
 Delete(arr);
 ```
-This functionality resembles C++ way of doing things, and, as you are requred to manually delete your objects, may lead to memory leaks, if used carelessly. To help you debug your applications, dlib now also provides tools for memory profiling. To use it, compile everything with `--version=memoryDebug` option. 
+This functionality resembles C++ way of doing things, and, as you are requred to manually delete your objects, may lead to memory leaks, if used carelessly. To help you debug your applications, dlib now also provides а simple tool for memory profiling. To use it, compile everything with `--version=memoryDebug` option. 
 
 The function `printMemoryLog` outputs an allocation log with type and size information. Objects that remain in memory (undeleted) are marked as such.
 ```d
