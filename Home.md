@@ -35,12 +35,16 @@ We also adhere the following ideas:
 A large effort is recently being made to lessen GC usage in dlib. The main policy is to make the user responsible for memory allocation, not the library. All necessary internal allocations must avoid using GC and instead should use dlib.core.memory routines (which are, in turn, based on standard C malloc/free).
 
 This task is still far from being complete, so dlib is only partially GC-free. The following is a list of modules that support manual memory management:
+* dlib.core is fully GC-free
+* dlib.container is fully GC-free
+* dlib.xml is fully GC-free
+* dlib.functional is fully GC-free
+* dlib.coding is fully GC-free
+* dlib.text is fully GC-free
 * dlib.math originally avoids GC usage, being designed for real-time application purposes
 * dlib.geometry is partially GC-free (full code audit haven't been done yet, use with care)
-* dlib.container is fully GC-free
 * dlib.filesystem has (incomplete) GC-free implementations of its interfaces (dlib.filesystem.stdfs)
-* dlib.image is partially GC-free (there are UnmanagedImage class and fully GC-free image decoders)
-* dlib.xml is fully GC-free.
+* dlib.image is partially GC-free (there are UnmanagedImage class and fully GC-free image decoders).
 
 First-place candidate for memory related refactoring is most part of dlib.image (filtering etc.)
 
