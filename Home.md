@@ -1,7 +1,7 @@
 dlib is a growing collection of native D language libraries that implement common functionality (read below about our definition of "common"). It is useful for various higher-level projects - such as game engines, rendering pipelines and multimedia applications.
 
 Currently dlib contains the following packages:
-* dlib.core - modules that are widely used by other packages
+* [[dlib.core|dlib.core]] - modules that are widely used by other packages
 * dlib.container - containers and data structures
 * dlib.filesystem - abstract FS interface and its implementations for Windows and POSIX filesystems
 * dlib.functional - some functional programming idioms (HOFs, combiners, quantifiers, etc.)
