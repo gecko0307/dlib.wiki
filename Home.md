@@ -46,7 +46,7 @@ This task is still far from being complete, so dlib is only partially GC-free. T
 * dlib.filesystem has (incomplete) GC-free implementations of its interfaces (dlib.filesystem.stdfs)
 * dlib.image is partially GC-free (there are UnmanagedImage class and fully GC-free image decoders).
 
-First-place candidate for memory related refactoring is most part of dlib.image (filtering etc.)
+First-place candidates for memory related improvement is most part of dlib.image (filtering etc.) and missing functionality in dlib.filesystem.stdfs.
 
 ### Issue tracker
 On GitHub issue tracker, we use several labels to mark bugs and improvements:
