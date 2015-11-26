@@ -1,0 +1,1 @@
+Minimalistic XML reading module. While XML is in many ways inferior to its modern alternatives such as JSON, YAML, OpenDDL, etc., it nevertheless still has a wide use in different information systems. So, because almost everyone occasionally has to read XML, we provide a simple solution to this task.
