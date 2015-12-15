@@ -19,7 +19,7 @@ Why dlib? Read the [Rationale](https://github.com/gecko0307/dlib/wiki/Rationale)
 It is hard to tell exactly what dlib is, but much easier to list what it isn't:
 * dlib is not a complete application development framework. It won't include GUI, window management, input handling, event system and so on, because there are already enought mature and useable GUI toolkits;
 * dlib is not a "second standard library". We try to keep Phobos dependency low, but making dlib fully replace the standard library is not our goal;
-* dlib is not a game engine. Instead, it provides functionality for building one;
+* dlib is not a game engine. Instead, it provides core functionality for building one;
 * dlib is not an experimenting ground. We don't invent new ideas, we only make efficient and useable implementations.
 
 Our general principle is the following: if some concept is well-defined and has a main time-proven way of implementation, then this concept is considered "common" and could be included to dlib. If, on the contrary, something has no "right way" of doing it, then it considered "not common". In this case everyone should be free to experiment and make their own decisions - dlib will stay away from that.
@@ -27,11 +27,11 @@ Our general principle is the following: if some concept is well-defined and has 
 In short, dlib doesn't force arguable things.
 
 We also adhere the following ideas:
+* Our "Holy Trinity" are Performance, Portability and Usage Simplicity. They are more important than everything else;
 * No dependencies, third-party libraries, bindings, wrappers, whatsoever. No one likes dependencies. We keep it self-sufficient to make usage, shipping and maintenance easier;
 * Internal dependency between modules is minimal. If you don't need something (for example, dlib.image or dlib.xml), you can throw it out;
-* dlib's interfaces are platform-independent, while implementations may be not. The general principle is to allow user to write fully cross-platform code, while maintaining all the platform-dependent stuff at the backend.
-* dlib avoids dynamic memory allocation where possible. Where not possible, it tries to rely on user for that. Read below about our memory management policy.
-* We intentionally don't provide any build scripts or makefiles (except DUB file, which is somewhat standard for D programs nowadays). All of those suck when it comes to portability. So it is up to you how to compile dlib - use either DUB or your own favourite build tool.
+* dlib's interfaces are platform-independent, while implementations may be not. The general principle is to allow user to write fully cross-platform code, while maintaining all the platform-dependent stuff at the backend;
+* dlib avoids dynamic memory allocation where possible. Where not possible, it tries to rely on user for that. Read below about our memory management policy;
 * [to be continued...]
 
 ### Memory Management
