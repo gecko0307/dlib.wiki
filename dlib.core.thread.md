@@ -15,3 +15,14 @@ Methods:
 * `void join()` - wait for the thread to terminate
 * `bool isRunning()` - check if the thread is running
 * `void terminate()` - terminate the thread immediately. This functionality is unsafe, use with care.
+
+### Usage example
+```d
+void threadFunc()
+{
+    // do some job
+}
+
+Thread t = New!Thread(&threadFunc);
+t.start();
+```
