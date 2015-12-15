@@ -11,7 +11,7 @@ Methods:
 
 * `this(void function() func)` - initialize with a function pointer
 * `this(void delegate() func)` - initialize with a delegate
-* void start() - start the thread. This method returns immediately
-* void join() - wait for the thread to terminate
-* bool isRunning() - check if the thread is running
-* void terminate() - terminate the thread immediately. This functionality is unsafe, use with care.
+* `void start()` - start the thread. This method returns immediately
+* `void join()` - wait for the thread to terminate
+* `bool isRunning()` - check if the thread is running
+* `void terminate()` - terminate the thread immediately. This functionality is unsafe, use with care.
