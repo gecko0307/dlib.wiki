@@ -15,7 +15,7 @@ Currently dlib contains the following packages:
 * [[dlib.text|dlib.text]] - text processing.
 
 ### Philosophy behind the project
-Why dlib? Read the [Rationale](https://github.com/gecko0307/dlib/wiki/Rationale).
+Why dlib? Read the [[Rationale]].
 
 It is hard to tell exactly what dlib is, but much easier to list what it isn't:
 * dlib is not a complete application development framework. It won't include GUI, window management, input handling, event system and so on, because there are already enought mature and useable GUI toolkits;
