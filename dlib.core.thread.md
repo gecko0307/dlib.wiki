@@ -1,3 +1,4 @@
+# dlib.core.thread
 This module provides a platform-independent multithreading API. For now, it supports Windows and Posix threads (pthreads). The interface is greatly inspired by core.thread from Phobos, but dlib.core.thread is fully GC-free and can be used with dlib.core.memory allocators.
 
 Implementation notes:
@@ -17,6 +18,7 @@ Methods:
 * `void terminate()` - terminate the thread immediately. This functionality is unsafe, use with care.
 
 ### Usage example
+
 ```d
 void threadFunc()
 {
