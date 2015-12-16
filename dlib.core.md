@@ -5,5 +5,5 @@ This package provides functionality that is used by all other dlib packages:
 * [[dlib.core.thread|dlib.core.thread]] - cross-platform thread class (supports Windows and Posix)
 * [[dlib.core.oop|dlib.core.oop]] - prototype-based OOP system for D structs
 * [[dlib.core.bitio|dlib.core.bitio]] - bit-level manipulations
-* [[dlib.core.compound|dlib.core.compound]] - tuple+struct hyprid
+* [[dlib.core.compound|dlib.core.compound]] - tuple+struct hybrid
 * [[dlib.core.tuple|dlib.core.tuple]] - tuple constructing templates.
