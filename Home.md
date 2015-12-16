@@ -1,5 +1,4 @@
-![dlib-logo.png](./logo/dlib-logo.png)
-
+# dlib
 dlib is a growing collection of native D language libraries that implement common functionality (read below about our definition of "common"). It is useful for various higher-level projects - such as game engines, rendering pipelines and multimedia applications.
 
 Currently dlib contains the following packages:
