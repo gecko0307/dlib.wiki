@@ -1,1 +1,2 @@
+# dlib.geometry
 dlib.geometry extends dlib.math to provide Euclidean geometry objects and utilities. These include simplest shapes such as ray, plane, sphere, axis-aligned box, oriented box, triangle and triangle mesh. Additionally dlib.geometry provides basic support for Bézier and Hermite curves.
