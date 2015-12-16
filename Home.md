@@ -52,6 +52,8 @@ This task is still far from being complete, so dlib is only partially GC-free. T
 
 First-place candidates for memory related improvement is most part of dlib.image (filtering etc.) and missing functionality in dlib.filesystem.stdfs.
 
+Look [[Manual Memory Management|Manual Memory Management]] for more details on dlib.core.memory usage.
+
 ### Issue tracker
 On GitHub issue tracker, we use several labels to mark bugs and improvements:
 * Breaking change. This is self-descriptive: an improvement that breaks backward compatibility;
