@@ -38,7 +38,7 @@ We also adhere the following ideas:
 ### Memory Management
 A large effort is recently being made to lessen GC usage in dlib. The main policy is to make the user responsible for memory allocation, not the library. All necessary internal allocations must avoid using GC and instead should use dlib.core.memory routines (which are, in turn, based on standard C malloc/free).
 
-This task is still far from being complete, so dlib is only partially GC-free. The following is a list of modules that support manual memory management:
+This task is almost complete, but there is still a lot of work. The following is a list of modules that support manual memory management:
 * dlib.core is fully GC-free
 * dlib.container is fully GC-free
 * dlib.xml is fully GC-free
