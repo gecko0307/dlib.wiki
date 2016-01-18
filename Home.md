@@ -48,9 +48,9 @@ This task is almost complete, but there is still a lot of work. The following is
 * dlib.math originally avoids GC usage, being designed for real-time application purposes
 * dlib.geometry is partially GC-free (full code audit haven't been done yet, use with care)
 * dlib.filesystem has (incomplete) GC-free implementations of its interfaces (dlib.filesystem.stdfs)
-* dlib.image is partially GC-free (there are UnmanagedImage class and fully GC-free image decoders).
+* dlib.image is partially GC-free (there are UnmanagedImage class and fully GC-free image decoders, all image filters are also GC-free).
 
-First-place candidates for memory related improvement is most part of dlib.image (filtering etc.) and missing functionality in dlib.filesystem.stdfs.
+First-place candidates for memory related improvement are dlib.image (parallel image processing, HDRI, FFT) and  dlib.filesystem.stdfs (has missing functionality).
 
 Look [[Manual Memory Management|Manual-Memory-Management]] for more details on dlib.core.memory usage.
 
