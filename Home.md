@@ -9,7 +9,7 @@ Currently dlib contains the following packages:
 * [[dlib.math|dlib.math]] - linear algebra and numerical analysis (vectors, matrices, quaternions, etc.)
 * [[dlib.geometry|dlib.geometry]] - computational geometry (ray casting, primitives, intersection, etc.)
 * [[dlib.image|dlib.image]] - image processing (filters, color correction, FFT, HDRI, graphics formats I/O, support for 8 and 16-bit RGBA buffers and floating point operations)
-* [[dlib.audio|dlib.audio]] - sound processing. This package is currently in WIP status and is not recommended for production use
+* [[dlib.audio|dlib.audio]] - sound processing (synthesizers, audio formats I/O)
 * [[dlib.xml|dlib.xml]] - lightweight XML parser (supports UTF-8)
 * [[dlib.coding|dlib.codingl]] - data encryption and compression algorithms
 * [[dlib.text|dlib.text]] - text processing.
