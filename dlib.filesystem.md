@@ -1,5 +1,5 @@
 # dlib.filesystem
-Platform-independent file I/O abstraction. Includes file system interfaces and their implementations for Posix and Windows. Files are represented as streams (see [[dlib.core.stream|dlib.core.stream]]). GC-free version also exists.
+Platform-independent file I/O abstraction. Includes file system interfaces and their implementations for Posix and Windows. Files are represented as streams (see [[dlib.core.stream|dlib.core.stream]]).
 
 * [[dlib.filesystem.filesystem|dlib.filesystem.filesystem]] - abstract part (interfaces)
 * [[dlib.filesystem.local|dlib.filesystem.local]] - statically selected default implementation
