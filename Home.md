@@ -45,7 +45,7 @@ This task is almost complete, but there is still a lot of work. The following is
 * dlib.functional is fully GC-free
 * dlib.coding is fully GC-free
 * dlib.text is fully GC-free
-* dlib.math originally avoids GC usage, being designed for real-time application purposes
+* dlib.math originally avoids GC usage, being designed for real-time application purposes (warning: this is not true for Tensors, which can allocate in certain cases. Use carefully)
 * dlib.geometry is partially GC-free (full code audit haven't been done yet, use with care)
 * dlib.filesystem has GC-free implementations of its interfaces (dlib.filesystem.stdfs)
 * dlib.image is partially GC-free (there are UnmanagedImage class and fully GC-free image decoders, all image filters are also GC-free)
