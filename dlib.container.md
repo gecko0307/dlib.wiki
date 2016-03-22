@@ -1,5 +1,5 @@
 # dlib.container
-This package implements generic GC-free data containers, such as linked list, dynamic array, dictionary, etc. They are based on `dlib.core.memory` allocators. `dlib.container` useful when writing applications with manual memory management.
+This package implements generic GC-free data containers, such as linked list, dynamic array, dictionary, etc. They are based on `dlib.core.memory` allocators. `dlib.container` is useful when writing applications with manual memory management.
 
 * [[dlib.container.array|dlib.container.array]] - dynamic (expandable) array with random access
 * [[dlib.container.bst|dlib.container.bst]] - binary search tree
