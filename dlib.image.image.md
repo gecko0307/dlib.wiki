@@ -66,7 +66,7 @@ A class template that derives from SuperImage and implements a corresponding ima
 Methods:
 
 * `Color4 setPixel(Color4 col, int x, int y)` 
-* `Color4 getPixel(int x, int y)` - set and get a pixel using an integer color value. This methods are used internally by `opIndex` and `opIndexAssign` after converting floating-point color to appropriate pixel format. They are made public for optimization reasons, but generally they are not preferred/idiomatic way of accessing image data - use `opIndex` and `opIndexAssign` instead. 
+* `Color4 getPixel(int x, int y)` - set and get a pixel using an integer color value. This methods are used internally by subscript operator after converting floating-point color to appropriate pixel format. They are made public for optimization reasons, but generally they are not preferred/idiomatic way of accessing image data - use subscript operator instead. 
 
 ### Free functions
 
