@@ -63,6 +63,11 @@ A class template that derives from SuperImage and implements a corresponding ima
 * `Image!(PixelFormat.RGB16)` - `ImageRGB16`
 * `Image!(PixelFormat.RGBA16)` - `ImageRGBA16`
 
+Methods:
+
+* `Color4 setPixel(Color4 col, int x, int y)` 
+* `Color4 getPixel(int x, int y)` - set and get a pixel using an integer color value. This methods are used internally by `opIndex` and `opIndexAssign` after converting floating-point color to appropriate pixel format. They are made public for optimization reasons, but generally they are not preferred/idiomatic way of accessing image data - use `opIndex` and `opIndexAssign` instead. 
+
 ### Free functions
 
 * `SuperImage image(uint w, uint h, uint channels = 3, uint bitDepth = 8)` - all-in-one image factory function
