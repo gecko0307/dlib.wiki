@@ -38,8 +38,8 @@ Methods:
 
 Operators:
 
-* `Color4f opIndex(int x, int y)` - read a pixel with square bracket syntax (e.g. `color = img[x, y]`)
-* `Color4f opIndexAssign(Color4f c, int x, int y)` - write a pixel with square bracket syntax (e.g. `img[x, y] = color`)
+* `Color4f opIndex(int x, int y)` - read a pixel with subscript (square bracket) syntax (e.g. `color = img[x, y]`)
+* `Color4f opIndexAssign(Color4f c, int x, int y)` - write a pixel with subscript (square bracket) syntax (e.g. `img[x, y] = color`)
 
 Usage example:
 
