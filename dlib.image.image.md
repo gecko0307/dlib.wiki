@@ -53,7 +53,7 @@ img[100, 100] = Color4f(1.0f, 0.0f, 0.0f);
 ```
 
 ### class Image
-A class template that derives from SuperImage and implements a corresponding image type for each integer pixel format:
+A class template that derives from SuperImage and implements a corresponding image type for each supported integer pixel format:
 * `Image!(PixelFormat.L8)` - aliased as `ImageL8`
 * `Image!(PixelFormat.LA8)` - `ImageLA8`
 * `Image!(PixelFormat.RGB8)` - `ImageRGB8`
