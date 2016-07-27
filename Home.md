@@ -51,7 +51,7 @@ This task is almost complete, but there is still a lot of work. The following is
 * dlib.image is partially GC-free (there are UnmanagedImage class and fully GC-free image decoders, all image filters are also GC-free)
 * dlib.audio has also GC-free implementation of its generic interfaces.
 
-First-place candidates for memory related improvement are dlib.image (parallel image processing, HDRI, FFT) and dlib.geometry.
+First-place candidates for memory related improvement are dlib.image (parallel image processing, FFT) and dlib.geometry.
 
 Look [[Manual Memory Management|Manual-Memory-Management]] for more details on dlib.core.memory usage.
 
