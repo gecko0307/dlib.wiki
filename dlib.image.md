@@ -6,7 +6,6 @@ dlib.image is mostly well-suited for computer scientist's everyday image manipul
 dlib.image supports several popular image formats:
 
 |      | PNG | BMP | TGA | JPEG | HDR |
-|:----:|:---:|:---:|:---:|:----:|:---:|
 | load | yes | yes | yes |  yes | yes |
 |:----:|:---:|:---:|:---:|:----:|:---:|
 | save | yes | yes | yes |  no  |  no |
