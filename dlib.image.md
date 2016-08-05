@@ -3,6 +3,12 @@ Image processing package. This part of dlib is under active development, but the
 
 dlib.image is mostly well-suited for computer scientist's everyday image manipulation tasks. It may be used as a plotting/rendering backend, or an easy to use texture loader for games and demos. It is not (and probably not going to be) a full-blown graphics engine to compete with GEGL or Cairo. But if all you want is to write some pixels to PNG, dlib.image is the fastest way to get the job done without hassle.
 
+dlib.image supports several popular image formats:
+|      | PNG | BMP | TGA | JPEG | HDR |
+|:----:|:---:|:---:|:---:|:----:|:---:|
+| load | yes | yes | yes |  yes | yes |
+| save | yes | yes | yes |  no  |  no |
+
 ### Modules
 [[dlib.image.image|dlib.image.image]]
 
