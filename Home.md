@@ -3,16 +3,19 @@ dlib is a growing collection of native D language libraries that implement commo
 
 Currently dlib contains the following packages:
 * [[dlib.core|dlib.core]] - modules that are widely used by other packages
+* [[dlib.memory|dlib.memory]] - allocators and memory management functions
 * [[dlib.container|dlib.container]] - containers and data structures
 * [[dlib.filesystem|dlib.filesystem]] - abstract FS interface and its implementations for Windows and POSIX filesystems
-* [[dlib.functional|dlib.functional]] - some functional programming idioms (HOFs, combiners, quantifiers, etc.)
 * [[dlib.math|dlib.math]] - linear algebra and numerical analysis (vectors, matrices, quaternions, etc.)
 * [[dlib.geometry|dlib.geometry]] - computational geometry (ray casting, primitives, intersection, etc.)
 * [[dlib.image|dlib.image]] - image processing (filters, color correction, FFT, HDRI, graphics formats I/O, support for 8 and 16-bit RGBA buffers and floating point operations)
 * [[dlib.audio|dlib.audio]] - sound processing (synthesizers, audio formats I/O)
+* [[dlib.network|dlib.network]] - networking and web functionality
+* [[dlib.async|dlib.async]] - event loop and asynchronous programming capabilities
 * [[dlib.xml|dlib.xml]] - lightweight XML parser (supports UTF-8)
 * [[dlib.coding|dlib.coding]] - data encryption and compression algorithms
-* [[dlib.text|dlib.text]] - text processing.
+* [[dlib.text|dlib.text]] - text processing
+* [[dlib.functional|dlib.functional]] - some functional programming idioms (HOFs, combiners, quantifiers, etc.).
 
 ### Philosophy behind the project
 Why dlib? Read the [[Rationale]].
