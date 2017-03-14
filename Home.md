@@ -32,8 +32,8 @@ In short, dlib doesn't force arguable things.
 
 We also adhere the following ideas:
 * Our "Holy Trinity" are Performance, Portability and Usage Simplicity. They are more important than everything else;
-* No dependencies, third-party libraries, bindings, wrappers, whatsoever. No one likes dependencies. We keep it self-sufficient to make usage, shipping and maintenance easier;
-* Internal dependency between modules is minimal. If you don't need something (for example, dlib.image or dlib.xml), you can throw it out;
+* No dependencies, third-party libraries, bindings, wrappers, whatsoever. No one likes dependencies. We keep it self-sufficient to make usage, shipping and maintenance easier. dlib only depends on Phobos and system APIs like POSIX and Win32;
+* Internal dependency between modules is minimal. If you don't need something (for example, dlib.image, dlib.serialization or dlib.network), you can throw it out;
 * dlib's interfaces are platform-independent, while implementations may be not. The general principle is to allow user to write fully cross-platform code, while maintaining all the platform-dependent stuff at the backend;
 * dlib avoids dynamic memory allocation where possible. Where not possible, it tries to rely on user for that. Read below about our memory management policy;
 * [to be continued...]
@@ -44,7 +44,7 @@ A large effort is recently being made to lessen garbage collector usage in dlib.
 This task is almost complete, but there is still a lot of work. The following is a list of modules that support manual memory management:
 * dlib.core is fully GC-free
 * dlib.container is fully GC-free
-* dlib.xml is fully GC-free
+* dlib.serialization is fully GC-free
 * dlib.functional is fully GC-free
 * dlib.coding is fully GC-free
 * dlib.text is fully GC-free
