@@ -13,7 +13,7 @@ Currently dlib contains the following packages:
 * [[dlib.network|dlib.network]] - networking and web functionality
 * [[dlib.async|dlib.async]] - event loop and asynchronous programming capabilities
 * [[dlib.serialization|dlib.serialization]] - data serialization (currently includes lightweight XML parser)
-* [[dlib.coding|dlib.coding]] - data encryption and compression algorithms
+* [[dlib.coding|dlib.coding]] - data coding and compression algorithms
 * [[dlib.text|dlib.text]] - text processing
 * [[dlib.functional|dlib.functional]] - some functional programming idioms (HOFs, combiners, quantifiers, etc.).
 
