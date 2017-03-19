@@ -13,7 +13,7 @@ An enum that holds supported pixel formats:
 * `PixelFormat.RGBA16` - 16-bit RGBA
 * `PixelFormat.RGBA_FLOAT` - 32-bit floating point RGBA
 
-### class SuperImage
+### interface SuperImage
 Defines generalized interface of an image that abstracts from specific pixel format. It is recommended to use SuperImage when implementing new filters.
 
 Properties:
@@ -27,14 +27,11 @@ Properties:
 * `ubyte[] data` - raw pixel data
 * `auto row` - a range that represents 0..width (a row)
 * `auto col` - a range that represents 0..height (a column)
-* `float progress` - a value ranging from 0 to 1 that represents processing persentage
 
 Methods:
 
 * `SuperImage dup()` - create a copy of the image
 * `SuperImage createSameFormat(uint w, uint h)` - create a blank image of the same format and with specified width and height
-* `void updateProgress()` - make one processing step (increase `progress`)
-* `void resetProgress()` - reset `progress` to 0
 
 Operators:
 
