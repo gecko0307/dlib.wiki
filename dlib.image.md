@@ -8,7 +8,7 @@ dlib.image supports several popular image formats:
 |      | PNG | APNG | BMP | TGA | JPEG | HDR |
 |:----:|:---:|:----:|:---:|:---:|:----:|:---:|
 | load | yes | yes  | yes | yes |  yes | yes |
-| save | yes | no   | yes | yes |  no  |  no |
+| save | yes | yes  | yes | yes |  no  |  no |
 
 ### Modules
 [[dlib.image.image|dlib.image.image]]
