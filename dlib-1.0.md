@@ -1,12 +1,12 @@
 Long-term targets for dlib 1.0:
 
-- [ ] Make dlib entirely GC-free (#85)
+- [ ] Make dlib entirely GC-free ([#85](https://github.com/gecko0307/dlib/issues/85))
 - [ ] More Phobos-conforming containers (#123)
 - [ ] 'Big' matrices (e.g. matrices stored as dynamic arrays instead of static ones) - partially solved, now we have `dlib.math.tensor` to build generic matrices upon
 - [ ] GC-free string manipulation
 - [ ] Better text encodings support
 - [ ] File access modes (#132)
-- [ ] Progressive JPEG support
+- [ ] Progressive JPEG support (#66)
 - [ ] Saving HDR
 - [x] APNG support
 - [ ] OGG/Vorbis decoder
