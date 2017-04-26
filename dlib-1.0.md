@@ -12,3 +12,4 @@ Long-term targets for dlib 1.0:
 - [x] APNG support
 - [ ] OGG/Vorbis decoder
 - [ ] More unittests
+- [ ] Finish documentation
