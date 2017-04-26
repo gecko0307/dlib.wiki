@@ -32,6 +32,7 @@ A stream that allows to read data from it. Reading any data implies position adv
 * `final bool readBE(T)(T* value)` - reads big-endian integer, converts to native-endian and stores in `value`.
 
 ### interface OutputStream: Stream
+A stream that allows to write data into it.
 * `void flush()` - implementation-specific method. Usually it writes any unwritten data from output buffer. 
 * `bool writeable()` - returns `true` if stream can be written to.
 * `size_t writeBytes(const void* buffer, size_t count)` - attempts to write `count` bytes from the memory pointed by `buffer`. Returns number of bytes actually written.
@@ -41,11 +42,13 @@ A stream that allows to read data from it. Reading any data implies position adv
 * `final bool writeBE(T)(const T value)` - writes an integer in big-endian encoding.
 
 ### interface IOStream: InputStream, OutputStream
+A stream that allows both reading and writing data.
 
 ### class ArrayStream: InputStream
-* `this()`
-* `this(ubyte[] data, size_t size)`
-* `this(ubyte[] data)`
+A stream that encapsulates contents of an array. 
+* `this()` - initializes stream as empty.
+* `this(ubyte[] data, size_t size)` - initializes stream with an array of bytes and size of `size`.
+* `this(ubyte[] data)` - initializes stream with an array of bytes and size of `data.length`.
 
 ### Free functions
-* `StreamSize copyFromTo(InputStream input, OutputStream output)`
+* `StreamSize copyFromTo(InputStream input, OutputStream output)` - reads data from `input` and writes it to `output`.
