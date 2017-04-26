@@ -19,3 +19,8 @@ Delete(c);
 Delete(arr);
 Delete(s);
 ```
+
+### Memory profiler
+The module includes a simple memory profiler that can be turned on with `MemoryDebug` version switch. If active, it will store information about every allocation (type and size), and will mark those which are leaked (haven't been deleted).
+
+* `printMemoryLog()` - prints an allocation list. Does nothing if compiled without `MemoryDebug` option.
