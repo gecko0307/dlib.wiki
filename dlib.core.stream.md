@@ -51,4 +51,4 @@ A stream that encapsulates contents of an array.
 * `this(ubyte[] data)` - initializes stream with an array of bytes and size of `data.length`.
 
 ### Free functions
-* `StreamSize copyFromTo(InputStream input, OutputStream output)` - reads data from `input` and writes it to `output`.
+* `StreamSize copyFromTo(InputStream input, OutputStream output)` - reads data from `input` and writes it to `output`. Returns number of bytes read.
