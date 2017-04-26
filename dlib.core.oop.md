@@ -7,6 +7,9 @@ Prototype-based OOP system for structs. Uses some template black magic to implem
 ### mixin template Inherit(PT...)
 Inserts structs specified by `PT` type tuple as members and a dispatcher method that statically transfers any method calls and member accesses to corresponding child struct.
 
+### Free functions
+* `bool implements(T, I)()` - returns `true` if struct `T` has the same members and methods as struct `I`. This allows to use structs as static interfaces in generic code.
+
 ### Usage example
 
 ```d
