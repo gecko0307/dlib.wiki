@@ -1,13 +1,22 @@
 # dlib.core.stream
 Binary I/O stream interfaces. 
 
+### Type aliases
+`StreamPos` - an alias to `std.stdint.uint64_t`.
+`StreamSize` - an alias to `std.stdint.uint64_t`.
+`StreamOffset` - an alias to `std.stdint.int64_t`.
+
+### class SeekException: Exception
+An exception which is throwed on stream errors.
+
 ### interface Seekable
-* `StreamPos getPosition()`
-* `bool setPosition(StreamPos pos)`
-* `StreamSize size()`
-* `final StreamPos position(StreamPos pos)`
-* `final StreamPos position()`
-* `final StreamPos seek(StreamOffset amount)`
+Represents a stream container that knows the size of a stream and allows to change position within the stream.
+* `StreamPos getPosition()` - returns current position.
+* `bool setPosition(StreamPos pos)` - sets current position to pos. Returns `true` on success, `false` on failure.
+* `StreamSize size()` - returns the size of a stream in bytes.
+* `final StreamPos position(StreamPos pos)` - sets current position and returns it. Throws `SeekException` on failure.
+* `final StreamPos position()` - returns current position.
+* `final StreamPos seek(StreamOffset amount)` - relatively changes position. `amount` defines an offset from the current position (can be negative). Throws `SeekException` on failure.
 
 ### interface Stream: Seekable
 * `void close()`
