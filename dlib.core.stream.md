@@ -24,3 +24,17 @@ Binary I/O stream interfaces.
 * `void flush()`
 * `bool writeable()`
 * `size_t writeBytes(const void* buffer, size_t count)`
+* `final bool writeArray(T)(const T[] array)`
+* `final bool writeStringz(string text)`
+* `final bool writeLE(T)(const T value)`
+* `final bool writeBE(T)(const T value)`
+
+### interface IOStream: InputStream, OutputStream
+
+### class ArrayStream: InputStream
+* `this()`
+* `this(ubyte[] data, size_t size)`
+* `this(ubyte[] data)`
+
+### Free functions
+* `StreamSize copyFromTo(InputStream input, OutputStream output)`
