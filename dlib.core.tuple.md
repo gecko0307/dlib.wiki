@@ -1,5 +1,5 @@
 # dlib.core.tuple
-Templates that construct tuples.
+Templates that construct tuples of numeric values.
 
 ### template Tuple(E...)
 A tuple.
