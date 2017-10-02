@@ -11,23 +11,23 @@ dlib.image supports several popular image formats:
 | save | yes | yes  | yes | yes |  no  |  no |
 
 ### Modules
-[[dlib.image.color|dlib.image.color]] - standard RGBA color representation used across the package
-[[dlib.image.image|dlib.image.image]] - LDR image classes
-[[dlib.image.hdri|dlib.image.hdri]] - HDR image class
-[[dlib.image.animation|dlib.image.animation]] - animated images
-[[dlib.image.hsv|dlib.image.hsv]] - HSV color space
-[[dlib.image.arithmetics|dlib.image.arithmetics]] - arithmetic operations for images
-[[dlib.image.transform|dlib.image.transform]] - linear transformations for images
-[[dlib.image.fthread|dlib.image.fthread]] - a class that simplifies running filters in a separate thread
-[[dlib.image.parallel|dlib.image.parallel]] - multithreaded image processing
-[[dlib.image.signal2D|dlib.image.signal2D]] - FFT and pixel data in frequency domain
-[[dlib.image.compleximage|dlib.image.compleximage]] - RGB image composed out of frequency data
+* [[dlib.image.color|dlib.image.color]] - standard RGBA color representation used across the package
+* [[dlib.image.image|dlib.image.image]] - LDR image classes
+* [[dlib.image.hdri|dlib.image.hdri]] - HDR image class
+* [[dlib.image.animation|dlib.image.animation]] - animated images
+* [[dlib.image.hsv|dlib.image.hsv]] - HSV color space
+* [[dlib.image.arithmetics|dlib.image.arithmetics]] - arithmetic operations for images
+* [[dlib.image.transform|dlib.image.transform]] - linear transformations for images
+* [[dlib.image.fthread|dlib.image.fthread]] - a class that simplifies running filters in a separate thread
+* [[dlib.image.parallel|dlib.image.parallel]] - multithreaded image processing
+* [[dlib.image.signal2D|dlib.image.signal2D]] - FFT and pixel data in frequency domain
+* [[dlib.image.compleximage|dlib.image.compleximage]] - RGB image composed out of frequency data
 
 ### Subpackages
-[[dlib.image.filters|dlib.image.filters]] - various image filters and effects
-[[dlib.image.io|dlib.image.io]] - saving and loading image file formats
-[[dlib.image.render|dlib.image.render]] - drawing shapes and patterns
-[[dlib.image.resampling|dlib.image.resampling]] - image resizing using various interpolation methods
+* [[dlib.image.filters|dlib.image.filters]] - various image filters and effects
+* [[dlib.image.io|dlib.image.io]] - saving and loading image file formats
+* [[dlib.image.render|dlib.image.render]] - drawing shapes and patterns
+* [[dlib.image.resampling|dlib.image.resampling]] - image resizing using various interpolation methods
 
 ### Usage example
 Fill image with a color in HSV colorspace:
