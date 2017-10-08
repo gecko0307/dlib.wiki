@@ -6,7 +6,7 @@ Long-term targets for dlib 1.0:
 - [ ] Finish fixed-point arythmetics module
 - [ ] GC-free string manipulation
 - [ ] Better text encodings support
-- [ ] File access modes ([#132](https://github.com/gecko0307/dlib/issues/132))
+- [x] File access modes ([#132](https://github.com/gecko0307/dlib/issues/132))
 - [ ] Progressive JPEG support ([#66](https://github.com/gecko0307/dlib/issues/66))
 - [ ] Saving HDR
 - [x] APNG support
