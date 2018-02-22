@@ -1,7 +1,7 @@
 # dlib.core.ownership
 Object ownership system similar to Delphi's. All classes deriving from `Owner` can store references to objects implementing `Owned` interface (and other `Owner` objects as well). When an owner is deleted, its owned objects are also deleted.
 
-**This module is not compatible with GC-collected objects**. It can be used only with [[dlib.core.memory]]. Using it with objects allocated with some other way will cause application to crash.
+**This module is not compatible with GC-collected objects**. It can be used only with [[dlib.core.memory]]. Using it with objects allocated some other way will cause application to crash.
 
 ### interface Owned
 An empty interface that is used to mark objects that can be owned.
