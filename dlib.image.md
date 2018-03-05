@@ -18,6 +18,7 @@ dlib.image supports several popular image formats:
 * [[dlib.image.hsv|dlib.image.hsv]] - HSV color space
 * [[dlib.image.arithmetics|dlib.image.arithmetics]] - arithmetic operations for images
 * [[dlib.image.transform|dlib.image.transform]] - linear transformations for images
+* [[dlib.image.canvas|dlib.image.canvas]] - HTML5-like canvas
 * [[dlib.image.fthread|dlib.image.fthread]] - a class that simplifies running filters in a separate thread
 * [[dlib.image.parallel|dlib.image.parallel]] - multithreaded image processing
 * [[dlib.image.signal2D|dlib.image.signal2D]] - FFT and pixel data in frequency domain
