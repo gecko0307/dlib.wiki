@@ -12,6 +12,7 @@ dlib.math brings vector and matrix types to D, as well as numerical analysis and
 * [[dlib.math.dual|dlib.math.dual]] - dual numbers
 * [[dlib.math.dualquaternion|dlib.math.dualquaternion]] - dual quaternions
 * [[dlib.math.interpolation|dlib.math.interpolation]] - interpolation
+* [[dlib.math.smoothstep|dlib.math.smoothstep]] - smoothstep family functions
 * [[dlib.math.linsolve|dlib.math.linsolve]] - linear equation system solvers
 * [[dlib.math.combinatorics|dlib.math.combinatorics]] - combinatorics
 * [[dlib.math.diff|dlib.math.diff]] - automatic differentiation
