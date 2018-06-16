@@ -6,7 +6,7 @@ Using open standards is a good thing to do. And tying yourself to system-specifi
 
 Now, as a dlib user, why should you care? dlib is a collection of libraries designed, among other tasks, for game development. And it is a Free and Open Source project. It doesn't, of course, interact directly with OpenGL and can be used with any graphics API. But it likely would never existed if there was no OpenGL. When I started dlib as an Open Source project, my goal was to help game developers by providing them a set of basic tools that would play nicely on par with OpenGL, OpenAL, SDL, and other cross-platform solutions. If I had to stick with platform-specific API, such as DirectX for instance, I would rather use existing libraries. 
 
-For open and cross-platform game development, OpenGL is more important than anything else. By further using and supporting macOS, you support the evil of closiness, monopoly, and vendor lock-in.
+For open and cross-platform game development, OpenGL is more important than anything else. Whether you are game developer or not, by using and supporting macOS, you support the evil of closiness, monopoly, and vendor lock-in.
 
 Dropping macOS support for dlib and my other projects was my act of protest against Apple's policy. Anyone who cares for an open computing and cross-platform software development should boycott Apple's products. If you are macOS user, I suggest switching to an open Unix variant, such as Linux. Please apologize for any inconvenience this decision might cause to you. You probably still can use most of dlib's functionality, but there's no guarantee that this will continue. New features won't be tested under macOS, and compatibility issues will not be addressed.
 
