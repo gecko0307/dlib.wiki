@@ -8,7 +8,7 @@ dlib.image supports several popular image formats:
 |      | PNG | APNG | BMP | TGA | JPEG | HDR |
 |:----:|:---:|:----:|:---:|:---:|:----:|:---:|
 | load | yes | yes  | yes | yes |  yes | yes |
-| save | yes | yes  | yes | yes |  no  |  no |
+| save | yes | yes  | yes | yes |  no  | yes |
 
 ### Modules
 * [[dlib.image.color|dlib.image.color]] - standard RGBA color representation used across the package
