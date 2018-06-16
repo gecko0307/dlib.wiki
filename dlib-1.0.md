@@ -8,7 +8,7 @@ Long-term targets for dlib 1.0:
 - [ ] Better text encodings support
 - [x] File access modes ([#132](https://github.com/gecko0307/dlib/issues/132))
 - [ ] Progressive JPEG support ([#66](https://github.com/gecko0307/dlib/issues/66))
-- [ ] Saving HDR
+- [x] Saving HDR
 - [x] APNG support
 - [ ] OGG/Vorbis decoder
 - [ ] More unittests
