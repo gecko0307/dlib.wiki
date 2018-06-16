@@ -10,7 +10,7 @@ Now, as a dlib user, why should you care? dlib is a collection of libraries desi
 
 Whether you are game developer or not, by using and supporting macOS, you support software closiness, monopolism, and vendor lock-in. Dropping macOS support for dlib and my other projects was my act of protest against these. It is about customer and developer freedom. Anyone who cares for an open computing and cross-platform software development should boycott Apple's non-free products. 
 
-If you are a macOS user, I suggest switching to an open Unix variant, such as Linux. Please apologize for any inconvenience this decision might cause to you. You probably still can use dlib's OS-independent and Posix-based functionality, but there's no guarantee that this will continue. New features won't be tested under macOS, and compatibility issues will not be addressed.
+If you are a macOS user, I suggest switching to an open Unix variant, such as Linux. Please apologize for any inconvenience this decision might cause to you. You probably still can use dlib's OS-independent and Posix-based functionality, but new features won't be tested under macOS, and compatibility issues will not be addressed.
 
 _Timur Gafarov,_
 _creator of dlib_
