@@ -23,7 +23,7 @@ Properties:
 * `uint channels` - number of channels per pixel
 * `uint bitDepth` - bits per channel 
 * `uint pixelSize` - size of a pixel in bytes
-* `PixelFormat pixelFormat` - pixel format
+* `uint pixelFormat` - pixel format. Values from 0 to 255 are reserved for dlib, values 256 and above are application-specific. Built-in images return a value of `dlib.image.image.PixelFormat` or `dlib.image.hdri.FloatPixelFormat` enum
 * `ubyte[] data` - raw pixel data
 * `auto row` - a range that represents 0..width (a row)
 * `auto col` - a range that represents 0..height (a column)
