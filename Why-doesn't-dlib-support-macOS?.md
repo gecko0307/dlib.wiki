@@ -8,7 +8,7 @@ Now, as a dlib user, why should you care? dlib is a collection of libraries desi
 
 **For open and cross-platform game development, OpenGL is more important than anything else.** Direct3D is Windows-only, Metal is Apple-only, and Vulkan is not a direct replacement for OpenGL, being too low-level and hard to use.
 
-Whether you are a game developer or not, by using and supporting macOS, you support software closiness, monopolism, and vendor lock-in. Dropping macOS support for dlib and my other projects was my act of protest against these. It's not about offending macOS users, it's about fighting for customer and developer freedom. Anyone who cares for an open computing and cross-platform software development should boycott Apple's non-free products. 
+Whether you are a game developer or not, by using and supporting macOS, you support software closiness, monopolism, and vendor lock-in. Dropping macOS support from dlib and my other projects was my act of protest against these. It's not about offending macOS users, it's about fighting for customer and developer freedom. Anyone who cares for an open computing and cross-platform software development should boycott Apple's non-free products. 
 
 If you are a macOS user, please apologize for any inconvenience this decision might cause to you. I suggest switching to an open Unix variant, such as Linux. You probably still can use dlib's OS-independent and Posix-based functionality under macOS, but new features won't be purposefully ported to it, and possible compatibility issues won't be addressed.
 
