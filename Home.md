@@ -22,7 +22,7 @@ Why dlib? Read the [[Rationale]].
 
 It is hard to tell exactly what dlib is, but much easier to list what it isn't:
 * dlib is not a complete application development framework. It won't include GUI, window management, input handling, etc, because there are already enought mature GUI toolkits;
-* dlib is not a "second standard library". We try to keep Phobos dependency low due to our strict memory management policy, but making dlib fully replace the standard library is not our goal;
+* dlib is not a "second standard library". We try to keep Phobos dependency low due to our memory management policy, but turning dlib into a `betterC` library or some sort of Phobos replacement is not our goal;
 * dlib is not a game engine. Instead, it provides core functionality for building one;
 * dlib is not an experimenting ground. We don't invent new ideas, we only make efficient implementations.
 
