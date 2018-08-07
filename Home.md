@@ -20,24 +20,6 @@ Currently dlib contains the following packages:
 ### Philosophy behind the project
 Why dlib? Read the [[Rationale]].
 
-It is hard to tell exactly what dlib is, but much easier to list what it isn't:
-* dlib is not a complete application development framework. It won't include GUI, window management, input handling, etc, because there are already enought mature GUI toolkits;
-* dlib is not a "second standard library". We try to keep Phobos dependency low due to our memory management policy, but turning dlib into a `betterC` library or some sort of Phobos replacement is not our goal;
-* dlib is not a game engine. Instead, it provides core functionality for building one;
-* dlib is not an experimenting ground. We don't invent new ideas, we only make efficient implementations.
-
-Our general principle is the following: if some concept is well-defined and has time-proven way of implementation, then this concept is considered "common" and could be included to dlib. If, on the contrary, something has no "right way" of doing it, then it considered "not common". In this case everyone should be free to experiment and make their own decisions - dlib will stay away from that.
-
-In short, dlib doesn't force arguable things.
-
-We also adhere the following ideas:
-* Our "Holy Trinity" are Performance, Portability and Usage Simplicity. They are more important than everything else;
-* No dependencies, third-party libraries, bindings, wrappers, whatsoever. No one likes dependencies. We keep it self-sufficient to make usage, shipping and maintenance easier. dlib only depends on Phobos and system APIs like POSIX and Win32;
-* Internal dependency between modules is minimal. If you don't need something (for example, dlib.image, dlib.serialization or dlib.network), you can throw it out;
-* dlib's interfaces are platform-independent, while implementations may be not. The general principle is to allow user to write fully cross-platform code, while maintaining all the platform-dependent stuff at the backend;
-* dlib avoids dynamic memory allocation where possible. Where not possible, it tries to rely on user for that. Read below about our memory management policy;
-* [to be continued...]
-
 ### Memory Management
 A large effort is recently being made to lessen garbage collector usage in dlib. The main policy is to make the user responsible for memory allocation, not the library. All necessary internal allocations must avoid using GC and instead should use dlib.core.memory routines or dlib.memory allocators.
 
