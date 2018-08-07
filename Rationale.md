@@ -1,13 +1,14 @@
-# Rationale
-It is hard to tell exactly what dlib is, but much easier to list what it isn't:
-* dlib is not a complete application development framework. It won't include GUI, window management, input handling, etc, because there are already enought mature GUI toolkits;
-* dlib is not a "second standard library". We try to keep Phobos dependency low due to our memory management policy, but turning dlib into a `betterC` library or some sort of Phobos replacement is not our goal;
-* dlib is not a game engine. Instead, it provides core functionality for building one;
-* dlib is not an experimenting ground. We don't invent new ideas, we only make efficient implementations.
+dlib is:
+* a set of tools that simplify multimedia application development. It can be used (and is known to be used) as a math library and texture loader for game engines, or a prototyping platform for Computer Science research;
+* a platform for writing GC-free applications in D. If the garbage collector is your show-stopper for using D, you may consider using dlib and its [[best practices|Best Practices]].
+
+dlib is **NOT**:
+* a complete application development framework. It won't include GUI, window management, input handling, etc, because there are already enought mature GUI toolkits;
+* a "second standard library". We try to keep Phobos dependency low due to our memory management policy, but turning dlib into a `betterC` library or some sort of Phobos replacement is not our goal;
+* a game engine. Instead, it provides core functionality for building one;
+* an experimenting ground. We don't invent new ideas, we only make efficient implementations.
 
 Our general principle is the following: if some concept is well-defined and has time-proven way of implementation, then this concept is considered "common" and could be included to dlib. If, on the contrary, something has no "right way" of doing it, then it considered "not common". In this case everyone should be free to experiment and make their own decisions - dlib will stay away from that.
-
-In short, dlib doesn't force arguable things.
 
 We also adhere the following ideas:
 * Our "Holy Trinity" are Performance, Portability and Usage Simplicity. They are more important than everything else;
