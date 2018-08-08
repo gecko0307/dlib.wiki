@@ -20,7 +20,7 @@ void main()
 ```
 This may be enough for many simple cases, but if you're writing a big application with lots of objects things can quickly become complicated. The memory may end up leaking if you forget to delete some object, and bugs like that are not the easiest to fix. Garbage collection is there to solve this problem, but its solution brings plenty of other issues, so dlib provides an alternative - object ownership.
 
-Core concept of ownership is that any object may 'belong' to other object. When the owner object is deleted, all its belonging objects are also automatically deleted. This, of course, imposes some restrictions on object usage and lifetime, but the idea of ownership can be applied to many use cases, GUI and game engines being two common examples. If you can think of your data model as a tree, ownership is a perfect memory management policy for it.
+Core concept of ownership is that any object may 'belong' to other object. When the owner object is deleted, all its belonging objects are also automatically deleted.
 ```d
 import dlib.core.memory;
 import dlib.core.ownership;
@@ -40,6 +40,21 @@ void main()
     Delete(c1); // c2 is deleted automatically
 }
 ```
+This, of course, imposes some restrictions on object usage and lifetime, but the idea of ownership can be applied to many use cases, GUI and game engines being two common examples. If you can think of your data model as a tree, ownership is a perfect memory management policy for it.
+
+**Comparison**
+
+**D's native memory management**
+* Pros: 
+* Cons:
+
+**Pure New/Delete**
+* Pros: 
+* Cons:
+
+**Ownership**
+* Pros: 
+* Cons:
 
 ### Files
 TODO
