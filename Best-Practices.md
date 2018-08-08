@@ -40,23 +40,24 @@ void main()
     Delete(c1); // c2 is deleted automatically
 }
 ```
-This, of course, imposes some restrictions on object usage and lifetime, but the idea of ownership can be applied to many use cases, GUI and game engines being two common examples. If you can think of your data model as a tree, ownership is a perfect memory management policy for it.
+This, of course, imposes some restrictions on object's lifetime, but the idea of ownership can be applied to many use cases, GUI and game engines being two common examples. If you can think of your data model as a tree, ownership is a perfect memory management policy for it.
 
 **Comparison**
 
 **D's native memory management with GC**
-* Pros: easy to use, built into the language, fast.
+* Pros: easiest to use, built into the language.
 * Cons: unpredictable, requires additional logics to correctly handle external resources, still can cause memory leaks if used carelessly.
 * Summary: best suited for applications that constantly allocate short-living objects (such as servers), or for utilities that perform one task and then exit. Not suitable for game engines that work heavily with VRAM data, which cannot be managed with GC.
 
 **Pure New/Delete**
-* Pros: predictable, gives full control over memory management, you decide when to release your objects
+* Pros: predictable, gives full control over memory management.
 * Cons: requires too much discipline, unconvenient to use in big projects, often causes memory leaks and double free errors
 * Summary: best suited for relatively small games with simple engine architecture. In large projects turns code into inmaintainable mess.
 
 **Ownership**
-* Pros: 
-* Cons:
+* Pros: predictable, requires little or no programmer attention.
+* Cons: constraints object's lifetime, works only with classes, can be an overkill for small applications.
+* Summary: best suited for complex games and GUI applications. Useless if you don't write in object-oriented style.
 
 ### Files
 TODO
