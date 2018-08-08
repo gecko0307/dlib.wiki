@@ -18,7 +18,7 @@ void main()
     Delete(obj);
 }
 ```
-This may be enough for many simple cases, but if you're writing a big application with lots of objects things can quickly become complicated. The memory may end up leaking if you forget to delete some object, and bugs like that are not the easiest to fix. Garbage collection is there to solve this problem, but its solution brings plenty of other issues, so dlib provides an alternative - object ownership.
+This may be enough for many simple cases, but if you're writing an application with lots of objects things can quickly become complicated. The memory may end up leaking if you forget to delete some object, and bugs like that are not the easiest to fix. Garbage collection is there to solve this problem, but its solution brings plenty of other issues, so dlib provides an alternative - object ownership.
 
 Core concept of ownership is that any object may 'belong' to other object. When the owner object is deleted, all its belonging objects are also automatically deleted.
 ```d
@@ -44,13 +44,15 @@ This, of course, imposes some restrictions on object usage and lifetime, but the
 
 **Comparison**
 
-**D's native memory management**
-* Pros: 
-* Cons:
+**D's native memory management with GC**
+* Pros: easy to use, built into the language, fast.
+* Cons: unpredictable, requires additional logics to correctly handle external resources, still can cause memory leaks if used carelessly.
+* Summary: best suited for applications that constantly allocate short-living objects (such as servers), or for utilities that perform one task and then exit. Not suitable for game engines that work heavily with VRAM data, which cannot be managed with GC.
 
 **Pure New/Delete**
-* Pros: 
-* Cons:
+* Pros: predictable, gives full control over memory management, you decide when to release your objects
+* Cons: requires too much discipline, unconvenient to use in big projects, often causes memory leaks and double free errors
+* Summary: best suited for relatively small games with simple engine architecture. In large projects turns code into inmaintainable mess.
 
 **Ownership**
 * Pros: 
