@@ -59,6 +59,50 @@ This, of course, imposes some restrictions on object's lifetime, but the idea of
 * Cons: constraints object's lifetime, works only with classes, can be an overkill for small applications.
 * Summary: best suited for complex games and GUI applications. Useless if you don't write in object-oriented style.
 
+### Error Handling
+Exceptions are common mean of error handling, but we recommend against using them. They tend to increase code complexity, they are hard to manage properly, and they make applications crash too often. In D they are also tied to OOP and garbage collector. We recommend a simpler alternative - Go-style error tuples. They can be easily constructed using `Compound` type:
+```d
+import dlib.core.compound;
+
+Compound!(Data, string) doSomething()
+{
+    Data data;
+
+    // Process data
+
+    if (someErrorOccured)
+        return compound(data, "Error message");
+    else
+        return compound(data, "");
+}
+
+auto res = doSomething();
+if (res[1].length)
+    writeln(res[1]);
+else
+    // use res[0]
+```
+You can use nested functions to finalize your data before returning an error:
+```d
+Compound!(Data, string) doSomething()
+{
+    Data data;
+
+    Compound!(Data, string) error(string errorMsg)
+    {
+        // Finalize data...
+
+        return compound(data, errorMsg);
+    }
+
+    // Process data...
+
+    if (someErrorOccured)
+        return error("Error message");
+    else
+        return compound(data, "");
+}
+```
 ### Files
 TODO
 
