@@ -52,7 +52,7 @@ This, of course, imposes some restrictions on object's lifetime, but the idea of
 **Pure New/Delete**
 * Pros: predictable, gives full control over memory management.
 * Cons: requires too much discipline, unconvenient to use in big projects, often causes memory leaks and double free errors
-* Summary: best suited for relatively small games with simple engine architecture. In large projects turns code into inmaintainable mess.
+* Summary: best suited for relatively small games with simple engine architecture. In large projects turns code into unmaintainable mess.
 
 **Ownership**
 * Pros: predictable, requires little or no programmer attention.
