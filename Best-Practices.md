@@ -147,3 +147,11 @@ a.removeBack(1);
 assert(a.length == 2);
 a.free();
 ```
+```d
+import dlib.container.dict;
+
+Dict!(int, string) d = New!(Dict!(int, string))();
+d["key1"] = 10;
+d["key2"] = 20;
+Delete(d);
+```
