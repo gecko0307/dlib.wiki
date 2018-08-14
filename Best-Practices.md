@@ -104,8 +104,32 @@ Compound!(Data, string) doSomething()
 }
 ```
 ### Files
-TODO
+All file I/O in dlib is based on `dlib.core.stream` and `dlib.filesystem`. The latter supports both garbage-collected and manual memory management. 
 
+For simple cases use free functions from `dlib.filesystem.local`:
+```d
+InputStream s = openForInput("my.file");
+// can read from s
+
+OutputStream s = openForOutput("my.file");
+// can write to s
+```
+These functions will allocate GC memory. GC-free version of the code above will be the following:
+```d
+import dlib.filesystem.stdfs;
+
+StdFileSystem fs = New!StdFileSystem();
+
+InputStream s = fs.openForInput("my.file");
+// can read from s
+Delete(s);
+
+OutputStream s = fs.openForOutput("my.file");
+// can write to s
+Delete(s);
+
+Delete(fs);
+```
 ### Strings
 TODO
 
