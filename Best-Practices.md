@@ -134,4 +134,16 @@ Delete(fs);
 TODO
 
 ### Containers
-TODO
+dlib provides GC-free alternatives to D's native dynamic and associative arrays - `dlib.container.array` and `dlib.container.dict`, respectively.
+```d
+import dlib.container.array;
+
+DynamicArray!int a;
+a.insertBack(10);
+a.insertBack([11, 12, 13]);
+foreach(i, ref v; a)
+    writeln(v);
+a.removeBack(1);
+assert(a.length == 2);
+a.free();
+```
