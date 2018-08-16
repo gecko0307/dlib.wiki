@@ -42,6 +42,21 @@ void main()
 ```
 This, of course, imposes some restrictions on object's lifetime, but the idea of ownership can be applied to many use cases, GUI and game engines being two common examples. If you can think of your data model as a tree, ownership is a perfect memory management policy for it.
 
+If you want to release some non-owned objects (like arrays) or external resources (such as library or VRAM data) allocated by your object, do it in object's destructor:
+```d
+class MyClass: Owner
+{
+    //...
+
+    ~this()
+    {
+        Delete(myArray);
+        free(myExternalData);
+    }
+}
+```
+It is not recommended to use GC-allocated data in such objects. 
+
 **Comparison**
 
 **D's native memory management with GC**
