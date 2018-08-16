@@ -114,7 +114,7 @@ InputStream s = openForInput("my.file");
 OutputStream s = openForOutput("my.file");
 // can write to s
 ```
-These functions will allocate GC memory. GC-free version of the code above will be the following:
+The code above will allocate GC memory. It's GC-free version is the following:
 ```d
 import dlib.filesystem.stdfs;
 
@@ -130,9 +130,6 @@ Delete(s);
 
 Delete(fs);
 ```
-### Strings
-TODO
-
 ### Containers
 dlib provides GC-free alternatives to D's native dynamic and associative arrays - `dlib.container.array` and `dlib.container.dict`, respectively.
 ```d
