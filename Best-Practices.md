@@ -108,6 +108,9 @@ All file I/O in dlib is based on `dlib.core.stream` and `dlib.filesystem`. The l
 
 For simple cases use free functions from `dlib.filesystem.local`:
 ```d
+import dlib.core.stream;
+import dlib.filesystem.local;
+
 InputStream s = openForInput("my.file");
 // can read from s
 
