@@ -56,7 +56,7 @@ This, of course, imposes some restrictions on object's lifetime, but the idea of
 
 **Ownership**
 * Pros: predictable, requires little or no programmer attention.
-* Cons: constraints object's lifetime, works only with classes, can be an overkill for small applications.
+* Cons: constraints objects lifetime, works only with classes, can be an overkill for small applications.
 * Summary: best suited for complex games and GUI applications. Useless if you don't write in object-oriented style.
 
 ### Error Handling
