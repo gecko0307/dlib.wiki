@@ -67,7 +67,7 @@ It is not recommended to use GC-allocated data in such objects.
 **Pure New/Delete**
 * Pros: predictable, gives full control over memory management.
 * Cons: requires too much discipline, unconvenient to use in big projects, often causes memory leaks and double free errors
-* Summary: best suited for relatively small games with simple engine architecture. In large projects turns code into unmaintainable mess.
+* Summary: best suited for relatively small apps and games with simple engine architecture. In large projects turns code into unmaintainable mess.
 
 **Ownership**
 * Pros: predictable, requires little or no programmer attention.
