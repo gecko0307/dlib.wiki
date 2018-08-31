@@ -60,7 +60,7 @@ It is not recommended to use GC-allocated data in such objects.
 **Comparison**
 
 **D's native memory management with GC**
-* Pros: easiest to use, built into the language.
+* Pros: easiest to use, part of the language syntax.
 * Cons: unpredictable, requires additional logics to correctly handle external resources, still can cause memory leaks if used carelessly.
 * Summary: best suited for applications that constantly allocate short-living objects (such as servers), or for utilities that perform one task and then exit. Not suitable for game engines that work heavily with VRAM data, which cannot be managed with GC.
 
