@@ -10,5 +10,5 @@ Long-term targets for dlib 1.0:
 - [x] Saving HDR
 - [x] APNG support
 - [ ] OGG/Vorbis decoder
-- [ ] More unittests
+- [ ] More unittests (at least 60% coverage)
 - [ ] Finish documentation
