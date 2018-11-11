@@ -6,7 +6,7 @@ Using open standards is a good thing to do. And tying yourself to system-specifi
 
 Now, as a dlib user, why should you care? dlib is a collection of libraries designed, among other tasks, for game development. And it is a Free and Open Source project. It doesn't, of course, interact directly with OpenGL and can be used with any graphics API. But it likely would never exist if there was no OpenGL. When I started dlib as an Open Source project, my goal was to help D game developers by providing them a set of basic tools that would play nicely with OpenGL, OpenAL, SDL, and other cross-platform solutions. It just felt natural to use them with D, which is also fully cross-platform. If I had to stick with platform-specific API, such as Direct3D for instance, I would rather use C++ with existing libraries. 
 
-**For open and cross-platform game development, OpenGL is more important than anything else.** Direct3D is Windows-only, Metal is Apple-only, and Vulkan is not a direct replacement for OpenGL, being far less widespread, too low-level and hard to use.
+**For open and cross-platform game development, OpenGL is more important than anything else.** Direct3D is Windows-only, Metal is Apple-only, and Vulkan is not a direct replacement for OpenGL, being considerably less widespread, too low-level and hard to use.
 
 Whether you are a game developer or not, by using and supporting macOS, you support software closiness, monopolism, and vendor lock-in. Dropping macOS support from dlib and my other projects was my act of protest against these. It's not about offending macOS users, it's about fighting for customer and developer freedom. Anyone who cares for an open computing and cross-platform software development should boycott Apple's non-free products. 
 
