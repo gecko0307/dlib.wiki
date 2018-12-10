@@ -170,3 +170,16 @@ d["key1"] = 10;
 d["key2"] = 20;
 Delete(d);
 ```
+
+### Strings
+dlib has its own string object which doesn't use GC. It uses UTF-8 and is compatible with native `string` type.
+```d
+import dlib.text.unmanagedstring;
+
+String s = "hello";
+s ~= ", world";
+s ~= '!';
+string dStr = s;
+assert(dStr == "hello, world!");
+s.free();
+```
