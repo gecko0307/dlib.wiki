@@ -86,7 +86,7 @@ void main()
     printMemoryLeaks();
 }
 ```
-`printMemoryLeaks` will output a list of manually-allocated objects that were not deleted. Each entry is hinted with type name, size in bytes, file and line where the object was allocated at. 
+`printMemoryLeaks` will output a list of manually-allocated objects that were not deleted. Each entry is hinted with type name, size in bytes, and location (file and line) the object was allocated at. 
 
 ### Error Handling
 Exceptions are common mean of error handling, but we recommend against using them. They tend to increase code complexity, they are hard to manage properly, and they make applications crash too often. In D they are also tied to OOP and garbage collector. We recommend a simpler alternative - Go-style error tuples. They can be easily constructed using `Compound` type:
