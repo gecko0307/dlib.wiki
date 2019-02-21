@@ -1,6 +1,6 @@
 # Manual Memory Management
 
-> Note: there is more informative article on dlib memory management tools - [[Best Practices]]. You may want to check it out as well.
+> Note: there is more informative article on dlib's memory management tools - [[Best Practices]]. You may want to check it out as well.
 
 From version 0.5.0, dlib supports manual memory management (MMM) based on standard C malloc/free. You can use the module `dlib.core.memory` to allocate classes, structs and arrays in unmanaged heap using `New` and `Delete` template functions:
 
