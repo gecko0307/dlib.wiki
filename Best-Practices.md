@@ -1,4 +1,4 @@
-This page describes an idiomatic way of writing dlib-friendly code.
+This page describes an idiomatic way of writing dlib-friendly code. You are strongly encouraged to read this before writing new modules for the library and extending existing ones.
 
 ### Memory
 Writing effective and predictable real-time applications require full control over dynamic memory allocation and freeing. Garbage collector, which is one of the most controversial features of D, is unaffordable for a strict real-time system. Luckily we can do allocations manually with `malloc` instead of D's native heap allocator, but isn't it a step backward into the old days of С? Not with dlib! 
