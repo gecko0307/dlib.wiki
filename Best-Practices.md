@@ -74,6 +74,20 @@ It is not recommended to use GC-allocated data in such objects.
 * Cons: constraints objects lifetime, works only with classes, can be an overkill for small applications.
 * Summary: best suited for complex games and GUI applications. Useless if you don't write in object-oriented style.
 
+### Memory profiling
+dlib includes built-in memory profiler that helps you to debug memory leaks when using `New` and `Delete`. Usage is the following:
+```d
+import dlib.core.memory;
+
+void main()
+{
+    enableMemoryProfiler(true);
+    // Run your code...
+    printMemoryLeaks();
+}
+```
+`printMemoryLeaks` will output a list of manually-allocated objects that were not deleted. Each entry is hinted with type name, size in bytes, file and line where the object was allocated at. 
+
 ### Error Handling
 Exceptions are common mean of error handling, but we recommend against using them. They tend to increase code complexity, they are hard to manage properly, and they make applications crash too often. In D they are also tied to OOP and garbage collector. We recommend a simpler alternative - Go-style error tuples. They can be easily constructed using `Compound` type:
 ```d
