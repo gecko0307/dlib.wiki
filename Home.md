@@ -23,7 +23,7 @@ Why dlib? Read the [[Rationale]].
 ### Memory Management
 A large effort is recently being made to lessen garbage collector usage in dlib. The main policy is to make the user responsible for memory allocation, not the library. All necessary internal allocations must avoid using GC and instead should use dlib.core.memory routines or dlib.memory allocators.
 
-This task is almost complete, but there is still some work left. See [#158](https://github.com/gecko0307/dlib/issues/158) for status.
+This task is almost complete. See [#158](https://github.com/gecko0307/dlib/issues/158) for status.
 
 First-place candidates for memory related improvement are dlib.image (parallel image processing, FFT) and dlib.geometry.
 
