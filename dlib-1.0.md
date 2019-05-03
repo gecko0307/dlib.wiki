@@ -9,4 +9,3 @@ Long-term targets for dlib 1.0:
 - [ ] Progressive JPEG support ([#66](https://github.com/gecko0307/dlib/issues/66))
 - [x] Saving HDR
 - [x] APNG support
-- [ ] More unittests (at least 60% coverage)
