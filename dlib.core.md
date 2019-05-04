@@ -2,7 +2,7 @@
 This package provides functionality that is used by all other dlib packages.
 
 ### Modules
-* [[dlib.core.memory|dlib.core.memory]] - instantiator for classes, arrays and structs. Includes a simple memory profiler that can be turned on with `MemoryDebug` version switch
+* [[dlib.core.memory|dlib.core.memory]] - unmanaged dynamic allocation of classes, arrays and structs
 * [[dlib.core.ownership|dlib.core.ownership]] - object ownership mechanism that simplifies memory management
 * [[dlib.core.stream|dlib.core.stream]] - binary steam interface that abstractizes common I/O tasks
 * [[dlib.core.thread|dlib.core.thread]] - cross-platform thread class (supports Windows and Posix)
