@@ -23,7 +23,7 @@ Why dlib? Read the [[Rationale]].
 ### Memory Management
 dlib can be used both in garbage-collected and GC-free applications. It is written in such way that GC-based functionality is straightforward and idiomatic, while using dlib without GC requires writing more verbose code.
 
-Look [[Manual Memory Management|Manual-Memory-Management]] for more details on this topic.
+Look [[Best Practices|Best-Practices#memory]] for more details on this topic.
 
 ### Issue tracker
 On GitHub issue tracker, we use several labels to mark bugs and improvements:
