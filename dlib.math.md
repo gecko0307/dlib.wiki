@@ -18,5 +18,4 @@ dlib.math brings vector and matrix types to D, as well as numerical analysis and
 * [[dlib.math.diff|dlib.math.diff]] - automatic differentiation
 * [[dlib.math.fft|dlib.math.fft]] - fast Fourier transform
 * [[dlib.math.sse|dlib.math.sse]] - SSE-based optimizations for some commonly used vector and matrix operations
-* [[dlib.math.utils|dlib.math.utils]] - utility math functions
-* [[dlib.math.fixed|dlib.math.fixed]] - fixed-point arythmetics
+* [[dlib.math.utils|dlib.math.utils]] - utility math functions.
