@@ -20,7 +20,7 @@ Currently dlib contains the following packages:
 Why dlib? Read the [[Rationale]].
 
 ### Memory Management
-dlib can be used both in garbage-collected and GC-free applications. Using its GC-based functionality is straightforward and idiomatic, while following GC-free path requires writing more verbose code.
+dlib can be used both in garbage-collected and GC-free applications. Using its GC-based functionality is straightforward and D-ish, while following GC-free path requires writing more verbose code.
 
 **Note:** dlib is neither `betterC` nor `@nogc` library! We support GC-compatible and GC-free programming styles under one unified API, which consequently can't be constrained as `@nogc`.
 
