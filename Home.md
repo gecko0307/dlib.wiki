@@ -22,7 +22,7 @@ Why dlib? Read the [[Rationale]].
 ### Memory Management
 dlib can be used both in garbage-collected and GC-free applications. It is written in such way that GC-based functionality is straightforward and idiomatic, while using dlib without GC requires writing more verbose code.
 
-Warning: dlib is neither `betterC` nor `@nogc` library! We support GC-compatible and GC-free programming styles under one unified API, which consequently can't be constrained as `@nogc`.
+**Note:** dlib is neither `betterC` nor `@nogc` library! We support GC-compatible and GC-free programming styles under one unified API, which consequently can't be constrained as `@nogc`.
 
 Look [[Best Practices|Best-Practices#memory]] for more details on this topic.
 
