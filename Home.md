@@ -11,11 +11,10 @@ Currently dlib contains the following packages:
 * [[dlib.image|dlib.image]] - image processing (filters, color correction, FFT, HDRI, graphics formats I/O, support for 8 and 16-bit RGBA buffers and floating point operations)
 * [[dlib.audio|dlib.audio]] - sound processing (synthesizers, audio formats I/O)
 * [[dlib.network|dlib.network]] - networking and web functionality
-* [[dlib.async|dlib.async]] - event loop and asynchronous programming capabilities (not available in master branch)
-* [[dlib.serialization|dlib.serialization]] - data serialization (currently includes lightweight XML parser)
+* [[dlib.serialization|dlib.serialization]] - data serialization
 * [[dlib.coding|dlib.coding]] - data coding and compression algorithms
 * [[dlib.text|dlib.text]] - text processing
-* [[dlib.functional|dlib.functional]] - some functional programming idioms (HOFs, combiners, quantifiers, etc.).
+* [[dlib.functional|dlib.functional]] - some functional programming idioms.
 
 ### Philosophy behind the project
 Why dlib? Read the [[Rationale]].
