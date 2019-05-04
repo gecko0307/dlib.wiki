@@ -21,13 +21,9 @@ Currently dlib contains the following packages:
 Why dlib? Read the [[Rationale]].
 
 ### Memory Management
-A large effort is recently being made to lessen garbage collector usage in dlib. The main policy is to make the user responsible for memory allocation, not the library. All necessary internal allocations must avoid using GC and instead should use dlib.core.memory routines or dlib.memory allocators.
+dlib can be used both in garbage-collected and GC-free applications. It is written in such way that GC-based functionality is straightforward and idiomatic, while using dlib without GC requires writing more verbose code.
 
-This task is almost complete. See [#158](https://github.com/gecko0307/dlib/issues/158) for status.
-
-First-place candidates for memory related improvement are dlib.image (parallel image processing, FFT) and dlib.geometry.
-
-Look [[Manual Memory Management|Manual-Memory-Management]] for more details on dlib.core.memory usage.
+Look [[Manual Memory Management|Manual-Memory-Management]] for more details on this topic.
 
 ### Issue tracker
 On GitHub issue tracker, we use several labels to mark bugs and improvements:
