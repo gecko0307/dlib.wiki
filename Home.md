@@ -17,7 +17,7 @@ Currently dlib contains the following packages:
 * [[dlib.functional|dlib.functional]] - some functional programming idioms.
 
 ### Philosophy behind the project
-Why dlib? Read the [[Rationale]] and [[FAQ]].
+Why dlib? Read the [[Rationale]]. There's also [[FAQ]] that explains dlib's design decisions.
 
 ### Memory Management
 dlib can be used both in garbage-collected and GC-free applications. Using its GC-based functionality is straightforward and D-ish, while following GC-free path requires writing more verbose code.
