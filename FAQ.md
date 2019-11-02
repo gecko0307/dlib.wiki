@@ -1,6 +1,6 @@
 ### 1. Why not `@nogc` or `betterC`?
 
-For compatibility reasons. We support GC-compatible and GC-free programming styles under one unified API, which consequently can't be constrained as `@nogc`. Independence from Phobos and GC is not the goal of this project. dlib provides manual memory allocators, but it doesn't prevent you from using GC.
+For compatibility reasons. We support GC-compatible and GC-free programming styles under one unified API, which consequently can't be constrained as `@nogc`. Strict independence from Phobos and GC is not the goal of this project. dlib provides manual memory allocators, but it doesn't prevent you from using GC.
 dlib also uses Phobos, which is not `betterC` compatible. If you want strict independence of druntime (e.g, for embedded systems, ARM, WebASM, etc.), dlib probably is not for you.
 
 ### 2. Why `DynamicArray` and `String` don't use struct destructors to free the memory?
