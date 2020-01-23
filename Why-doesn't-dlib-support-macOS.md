@@ -1,4 +1,4 @@
-Since 06.06.2018, I don't care for macOS compatibility in dlib anymore. CI builds for macOS were stopped. You probably still can use dlib's OS-independent and Posix-based functionality under macOS, but new features won't be purposefully ported to it, and possible compatibility issues won't be resolved. 
+Since 06.06.2018, I don't care for macOS compatibility in my projects, including dlib. CI builds for macOS were stopped. You probably still can use dlib's OS-independent and Posix-based functionality under macOS, but new features won't be purposefully ported to it, and possible compatibility issues won't be resolved. 
 
 The reason behind this is not technical, but political. **Apple announced that OpenGL, an open standard for high performance graphics API, will be deprecated in macOS 10.14 Mojave in favour of Apple's proprietary Metal API.** As an apologist of FOSS movement, I can't agree with such policy because it seriously affects the world of open computing.
 
