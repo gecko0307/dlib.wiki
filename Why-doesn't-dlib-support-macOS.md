@@ -1,4 +1,4 @@
-Since 06.06.2018, dlib officially doesn't support macOS. CI builds for macOS were stopped. You probably still can use dlib's OS-independent and Posix-based functionality under macOS, but new features won't be purposefully ported to it, and possible compatibility issues won't be resolved. 
+Since 06.06.2018, I don't care for macOS compatibility in dlib anymore. CI builds for macOS were stopped. You probably still can use dlib's OS-independent and Posix-based functionality under macOS, but new features won't be purposefully ported to it, and possible compatibility issues won't be resolved. 
 
 The reason behind this is not technical, but political. **Apple announced that OpenGL, an open standard for high performance graphics API, will be deprecated in macOS 10.14 Mojave in favour of Apple's proprietary Metal API.** As an apologist of FOSS movement, I can't agree with such policy because it seriously affects the world of open computing.
 
@@ -15,4 +15,4 @@ Whether you are a game developer or not, by using and supporting macOS, you supp
 If you are a macOS user, please apologize for any inconvenience this decision might cause to you. I suggest switching to an open Unix variant, such as Linux. Hope for your understanding.
 
 _Timur Gafarov,_
-_creator of dlib_
+_creator and maintainer of dlib_
