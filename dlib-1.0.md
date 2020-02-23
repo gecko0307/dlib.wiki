@@ -9,3 +9,6 @@ Long-term targets for dlib 1.0:
 - [x] Filtering of indexed PNG images ([#142](https://github.com/gecko0307/dlib/issues/142))
 - [x] Saving HDR
 - [x] APNG support
+- [ ] Remove old code, such as `dlib.functional.range`
+- [ ] Implement `UTF16Encoder`
+- [ ] Rewrite `Stack` and `Queue` to use `DynamicArray` under the hood instead of `LinkedList`
