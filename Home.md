@@ -14,7 +14,6 @@ Currently dlib contains the following packages:
 * [[dlib.serialization|dlib.serialization]] - data serialization
 * [[dlib.coding|dlib.coding]] - data coding and compression algorithms
 * [[dlib.text|dlib.text]] - text processing
-* [[dlib.functional|dlib.functional]] - some functional programming idioms.
 
 ### Philosophy behind the project
 Why dlib? Read the [[Rationale]]. There's also [[FAQ]] that explains dlib's design decisions.
