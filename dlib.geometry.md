@@ -3,9 +3,7 @@ dlib.geometry extends dlib.math to provide Euclidean geometry objects and utilit
 
 ### Modules
 * [[dlib.geometry.aabb|dlib.geometry.aabb]]
-* [[dlib.geometry.bezier|dlib.geometry.bezier]]
 * [[dlib.geometry.frustum|dlib.geometry.frustum]]
-* [[dlib.geometry.hermite|dlib.geometry.hermite]]
 * [[dlib.geometry.intersection|dlib.geometry.intersection]]
 * [[dlib.geometry.obb|dlib.geometry.obb]]
 * [[dlib.geometry.plane|dlib.geometry.plane]]
