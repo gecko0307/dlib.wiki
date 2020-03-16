@@ -9,7 +9,7 @@ dlib is **NOT**:
 * a game engine. Instead, it provides core functionality for building one;
 * an experimenting ground. We don't invent new ideas, we only make efficient implementations.
 
-Our general principle is the following: if some concept is well-defined and has time-proven way of implementation, then this concept is considered "common" and could be included to dlib. If, on the contrary, something has no "right way" of doing it, then it considered "not common". In this case everyone should be free to experiment and make their own decisions - dlib will stay away from that.
+Our general principle is the following: if some concept is well-defined and has time-proven way of implementation, then this concept is considered "common" and may be included to dlib. If, on the contrary, something has no "right way" of doing it, then it considered "not common". In this case everyone should be free to experiment and make their own decisions - dlib will stay away from that.
 
 We also adhere the following ideas:
 * Our "Holy Trinity" are Performance, Portability and Usage Simplicity. They are more important than everything else;
