@@ -13,3 +13,4 @@ Long-term targets for dlib 1.0:
 - [ ] Implement `UTF16Encoder`
 - [ ] Rewrite `Stack` and `Queue` to use `DynamicArray` under the hood instead of `LinkedList`
 - [ ] Text rendering support ([#164](https://github.com/gecko0307/dlib/issues/164))
+- [ ] Abstractize `TriMesh` class
