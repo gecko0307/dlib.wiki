@@ -11,7 +11,7 @@ Long-term targets for dlib 1.0:
 - [x] APNG support
 - [x] Remove deprecated modules, such as `dlib.functional.range`
 - [x] Implement `UTF16Encoder`
-- [ ] `dlib.concurrency`
+- [x] `dlib.concurrency`
 - [ ] Rewrite `Stack` and `Queue` to use `DynamicArray` under the hood instead of `LinkedList`
 - [ ] Text rendering support ([#164](https://github.com/gecko0307/dlib/issues/164))
 - [ ] Abstractize `TriMesh` class
