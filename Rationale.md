@@ -4,7 +4,7 @@ dlib is:
 * a toolkit for writing GC-free applications. If the garbage collector is what stops you from using D, you may consider using dlib and follow its [[best practices|Best Practices]]. You'll be surprised how compact and clean GC-free code can be.
 
 dlib is **NOT**:
-* a complete application development framework. It doesn't include GUI, window management, input handling, etc, because there are already enought mature GUI libraries;
+* a complete application development framework. It doesn't include GUI, window management, input handling, etc, because there are enought popular libraries for that;
 * a second standard library. We try to keep Phobos dependency low due to our memory management policy, but turning dlib into a `betterC` library or some sort of Phobos replacement is not our goal;
 * a game engine. Instead, it provides core functionality for building one;
 * an experimenting ground. We don't invent new ideas, we only make efficient implementations.
