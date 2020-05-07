@@ -14,5 +14,5 @@ Long-term targets for dlib 1.0:
 - [x] `dlib.concurrency`
 - [x] Rewrite `Stack` and `Queue` to use `DynamicArray` under the hood instead of `LinkedList`
 - [x] Text rendering support ([#164](https://github.com/gecko0307/dlib/issues/164))
-- [ ] #170
+- [ ] Get rid of toStringz in dlib.filesystem.stdfs ([#170](https://github.com/gecko0307/dlib/issues/170))
 - [ ] Abstractize `TriMesh` class
