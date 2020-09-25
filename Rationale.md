@@ -12,7 +12,7 @@ dlib is **NOT**:
 Our general principle is the following: if some concept is well-defined and has time-proven way of implementation, then this concept is considered "common" and may be included to dlib. If, on the contrary, something has no "right way" of doing it, then it considered "not common". In this case everyone should be free to experiment and make their own decisions - dlib will stay away from that.
 
 We also adhere the following ideas:
-* Our "Holy Trinity" are Performance, Portability and Usage Simplicity. They are more important than everything else;
+* Our "Holy Trinity" are Performance, Portability and Usage Simplicity. They are more important than anything else;
 * No dependencies, third-party libraries, bindings, wrappers, whatsoever. No one likes dependencies. We keep dlib self-sufficient to make usage, shipping and maintenance easier. dlib only depends on Phobos and system APIs like POSIX and Win32;
 * Internal dependency between modules is minimal. If you don't need something (for example, dlib.image, dlib.serialization or dlib.network), you can throw it out;
 * dlib's interfaces are platform-independent, while implementations may be not. The general principle is to allow user to write fully cross-platform code, while maintaining all the platform-dependent stuff at the backend;
