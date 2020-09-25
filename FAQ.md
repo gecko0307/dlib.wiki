@@ -2,7 +2,7 @@
 
 For historical and compatibility reasons. Core parts of dlib were written in 2011, long before `@nogc`. Initially we used GC, and later added support for GC-free programming style under the same API (such as `SuperImage` interface). 
 
-Strict independence from Phobos and GC, which is what ensured by `betterC` or `@nogc`, is not the goal of this project, and never was. If you need it (e.g, for embedded systems, ARM, WebASM, etc.), dlib probably is not for you.
+Strict independence from Phobos and GC, which is what ensured by `betterC` and `@nogc`, is not the goal of this project, and never was. If you need it (e.g, for embedded systems, ARM, WebASM, etc.), dlib probably is not for you.
 
 ### 2. Why `DynamicArray` and `String` don't use struct destructors to free the memory?
 
