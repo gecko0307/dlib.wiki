@@ -9,10 +9,10 @@ Long-term targets for dlib 1.0:
 - [x] Filtering of indexed PNG images ([#142](https://github.com/gecko0307/dlib/issues/142))
 - [x] Saving HDR
 - [x] APNG support
-- [x] Remove deprecated modules, such as `dlib.functional.range`
 - [x] Implement `UTF16Encoder`
 - [x] `dlib.concurrency`
 - [x] Rewrite `Stack` and `Queue` to use `DynamicArray` under the hood instead of `LinkedList`
 - [x] Text rendering support ([#164](https://github.com/gecko0307/dlib/issues/164))
 - [x] Get rid of `toStringz` in `dlib.filesystem.stdfs` ([#170](https://github.com/gecko0307/dlib/issues/170))
+- [ ] Remove deprecated modules
 - [ ] Migrate to GitHub Actions for CI
