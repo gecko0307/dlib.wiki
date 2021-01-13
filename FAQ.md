@@ -1,5 +1,5 @@
 ### 1. Why this project has the same name as Dlib for C++?
-Coincidence. dlib for D has no connection to Dlib for C++. Note: Dlib for C++ is usually written in title case, so it is suggested to write dlib for D in lowercase for less confusion. Lowercase also looks nicer :3
+Coincidence. dlib for D has no connection to Dlib for C++. Note: Dlib for C++ is usually written in title case, so it is suggested to write dlib for D in lowercase for less confusion. Lowercase version also looks nicer :3
 
 ### 2. Why not `@nogc` or `betterC`?
 
