@@ -1,5 +1,5 @@
-### 1. Why this project has the same name as dlib for C++?
-Coincidence. dlib for D has no connection to dlib for C++.
+### 1. Why this project has the same name as Dlib for C++?
+Coincidence. dlib for D has no connection to Dlib for C++.
 
 ### 2. Why not `@nogc` or `betterC`?
 
