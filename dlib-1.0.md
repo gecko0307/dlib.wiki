@@ -1,4 +1,4 @@
-Long-term targets for dlib 1.0:
+Todo list for dlib 1.0:
 
 - [x] Make dlib entirely GC-free ([#85](https://github.com/gecko0307/dlib/issues/85))
 - [x] More Phobos-conforming containers ([#123](https://github.com/gecko0307/dlib/issues/123))
