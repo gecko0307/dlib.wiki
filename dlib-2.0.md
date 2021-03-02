@@ -13,5 +13,5 @@ dlib 2.0 will consist of several API layers:
 4. Probably `dlib3` - a home for experimental features.
 
 ## Platform support
-dlib 2.0 will support at least Unix and Windows, x86 and x86_64. There is possibility of ARM/Android support
+dlib 2.0 will support at least Unix and Windows, x86 and x86_64. There is possibility of ARM/Android support for `dcore`.
 
