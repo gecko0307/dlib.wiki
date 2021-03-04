@@ -5,6 +5,10 @@ dlib 2.0 is the successor of dlib 0.x/1.x. It will have more thoroughly thought 
 * Dependency on Phobos
 * Mixed GC and GC-free code.
 
+## Premises
+* D community is embracing `@nogc`. New libraries should be usable together, and so they should be based on the same constraints and idioms. dlib 0.x/1.x historically went its own unique way without considering the ecosystem.
+* "dlib way" should be rethought. It began as a methodology to write self-contained code and reduce SPOF risks, but these ideas were never formulated as a set of strict principles. As a result, too many trade-offs accumulated over time while adding new features and trying to be backward-compatible. dlib aimed to provide solutions for specific problems and not a versatile framework in which users would implement their own solutions.
+
 ## Architecture proposal
 dlib 2.0 will consist of several API layers:
 1. `dcore` - `betterC`-compliant low-level API, a minimal standard library replacement with I/O, math, data manipulation, etc
