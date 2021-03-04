@@ -13,5 +13,9 @@ dlib 2.0 will consist of several API layers:
 4. Probably `dlib3` - a home for experimental features.
 
 ## Platform support
-dlib 2.0 will support at least Unix and Windows, x86 and x86_64. There is possibility of ARM/Android support for `dcore`.
+dlib 2.0 will support at least Unix and Windows, x86 and x86_64. There is possibility of ARM/Android support for `dcore`. 
+
+Some unresolved issues:
+* Should all platform-specific code be kept in `dcore`? If so, is it feasible to make it independent from Phobos, maintaining own system API bindings?
+* Should `dcore` support WebAssembly? How necessary abstractions and trade-offs will affect user code? We shoudn't make the library harder to use just to support an experimental platform.
 
