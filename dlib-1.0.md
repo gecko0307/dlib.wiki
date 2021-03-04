@@ -16,3 +16,4 @@ Todo list for dlib 1.0:
 - [x] Get rid of `toStringz` in `dlib.filesystem.stdfs` ([#170](https://github.com/gecko0307/dlib/issues/170))
 - [ ] Remove deprecated modules
 - [x] Migrate to GitHub Actions for CI
+- [ ] Achieve at least 50% coverage
