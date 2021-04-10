@@ -15,6 +15,6 @@ Todo list for dlib 1.0:
 - [x] Text rendering support ([#164](https://github.com/gecko0307/dlib/issues/164))
 - [x] Get rid of `toStringz` in `dlib.filesystem.stdfs` ([#170](https://github.com/gecko0307/dlib/issues/170))
 - [x] `PixelFormat` -> `IntegerPixelFormat`
-- [ ] Remove deprecated modules
+- [x] Remove deprecated modules
 - [x] Migrate to GitHub Actions for CI
 - [ ] Achieve at least 50% coverage
