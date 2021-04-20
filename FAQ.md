@@ -16,7 +16,7 @@ In dlib, there is only one multiplication - `matrix * columnVector`, being the m
 
 For example, with normal syntax, expression `m2 * m1 * v` will be evaluated as one full matrix multiplication (64 float multiplications) and one matrix-vector multiplication (9 float multiplications in affine case). With left-associative syntax, the equivalent `v * m1 * m2` will cause only two matrix-vector multiplications (total 18 float multiplications in affine case).
 
-Also inverted syntax is arguably easier to read.
+Also left-associative syntax is arguably easier to read.
 
 ### 4. Why `DynamicArray` and `String` don't use struct destructors to free the memory?
 
