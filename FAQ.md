@@ -10,7 +10,7 @@ Strict independence from Phobos and GC, which is what ensured by `betterC` and `
 ### 3. Why matrix-vector multiplication is inverted?
 Generally, there is only multiplication of two matrices, and matrix-vector multiplication is its special case. This operation is ambiguous, since you can see the vector as Nx1 matrix (column vector) or 1xN matrix (row vector). The order of operands (and hense results) will be different in each case. 
 
-Matrix multiplication involves multiplying each row vector of one matrix by each column vector of another matrix. So in first case (Nx1) we will do `matrix x columnVector`, in second case (1xN): `rowVector * matrix`. 
+Matrix multiplication involves multiplying each row vector of one matrix by each column vector of another matrix. So in first case (Nx1) we will do `matrix * columnVector`, in second case (1xN): `rowVector * matrix`. 
 
 In dlib, there is only one multiplication - `matrix * columnVector`, but it is written in inverse order: `columnVector * matrix` (defined as `opBinaryRight` overload for `Matrix` type). This goes against conventional math notation, but is a lot more optimal for long chained expressions. In a normal syntax, `m2 * m1 * v` will be evaluated as one full matrix multiplication (64 float multiplications) and one matrix-vector multiplication (9 float multiplications in affine case). With inverted syntax, the equivalent `v * m1 * m2` will cause only two matrix-vector multiplications (18 float multiplications total in affine case).
 
