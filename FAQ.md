@@ -1,4 +1,4 @@
-### 1. Why this project has the same name as Dlib for C++?
+### 1. Why this project has the same name as [Dlib for C++](http://dlib.net/)?
 Coincidence. dlib for D has no connection to Dlib for C++. Note: Dlib for C++ is usually written in title case, so it is suggested to write dlib for D in lowercase for less confusion. Also lowercase version looks nicer :3
 
 ### 2. Why not `@nogc` or `betterC`?
