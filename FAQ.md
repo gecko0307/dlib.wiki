@@ -14,7 +14,7 @@ Matrix multiplication involves multiplying each row vector of one matrix by each
 
 In dlib, there is only one multiplication - `matrix * columnVector`, being the most common of the two. But it is written in inverse (left-associative) order: `columnVector * matrix` (defined as `opBinaryRight` overload for `Matrix` type). This goes against conventional math notation, but is a lot more optimal for long chained expressions. 
 
-For example, with normal syntax, expression `m2 * m1 * v` will be evaluated as one full matrix multiplication (64 float multiplications) and then one matrix-vector multiplication (9 float multiplications in affine case). With left-associative syntax, the equivalent `v * m1 * m2` will cause only two matrix-vector multiplications (total 18 float multiplications in affine case).
+For example, with normal syntax, expression `m2 * m1 * v` without parentheses will be evaluated as one full matrix multiplication (64 float multiplications) and then one matrix-vector multiplication (9 float multiplications in affine case). With left-associative syntax, the equivalent `v * m1 * m2` will cause only two matrix-vector multiplications (total 18 float multiplications in affine case).
 
 Also left-associative syntax is arguably easier to read.
 
