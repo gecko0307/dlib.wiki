@@ -8,7 +8,7 @@ For historical and compatibility reasons. Core parts of dlib were written in 201
 Strict independence from Phobos and GC, which is what ensured by `betterC` and `@nogc`, is not the goal of this project, and never was. If you need it (e.g, for embedded systems, ARM, WebASM, etc.), dlib probably is not for you.
 
 ### 3. Why matrix-vector multiplication is inverted?
-The reason behind this is an optimization under common associativity rules. Generally speaking, there is actully only multiplication of two matrices, and matrix-vector multiplication is its special case. This operation is ambiguous, since you can see the vector as Nx1 matrix (column vector) or 1xN matrix (row vector). The order of operands (and hense results) will be different in each case. 
+The reason behind this is an optimization under common associativity rules. Generally speaking, there is actually only multiplication of two matrices, and matrix-vector multiplication is its special case. This operation is ambiguous, since you can see the vector as Nx1 matrix (column vector) or 1xN matrix (row vector). The order of operands (and hense results) will be different in each case. 
 
 Matrix multiplication involves multiplying each row vector of one matrix by each column vector of another matrix. So in first case (Nx1) we will do `matrix * columnVector`, in second case (1xN): `rowVector * matrix`. 
 
