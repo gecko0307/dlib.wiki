@@ -12,7 +12,7 @@ The reason behind this is an optimization under common associativity rules. Gene
 
 Matrix multiplication involves multiplying each row vector of one matrix by each column vector of another matrix. So in first case (Nx1) we will do `matrix * columnVector`, in second case (1xN): `rowVector * matrix`. 
 
-In dlib, there is only one multiplication - `matrix * columnVector`, being the most common of the two. But it is written in inverse (left-associative) order: `columnVector * matrix` (defined as `opBinaryRight` overload for `Matrix` type). This goes against conventional math notation, but is a lot cheaper for long chained expressions. 
+In dlib, there is only one multiplication - `matrix * columnVector`, being the most common of the two. But it is written in inverse (left-associative) order: `columnVector * matrix` (defined as `opBinaryRight` overload for `Matrix` type). This goes against conventional math notation, but computationally is a lot cheaper for long chained expressions. 
 
 For example, with normal syntax, expression `m2 * m1 * v` will be evaluated as one full matrix multiplication (64 float multiplications) and then one matrix-vector multiplication (9 float multiplications in affine case). With left-associative syntax, the equivalent `v * m1 * m2` will cause only two matrix-vector multiplications (total 18 float multiplications in affine case). Without parentheses there is no way to make compiler choose optimal execution path, so left-associative syntax was preferred as more concise and requiring less caution from the programmer.
 
