@@ -198,4 +198,4 @@ assert(dStr == "hello, world!");
 s.free();
 ```
 
-It also uses SSO (short string optimization), so that strings of less than 128 bytes (not Unicode codepoints) live entirely on the stack and don't allocate memory. Another advantage is that `String` is implicitly zero-terminated, so it can be passed to C libraries without onerous `toStringz`.
+It also uses SSO (short string optimization), so that strings of less than 128 bytes (not Unicode codepoints) live entirely on the stack and don't allocate memory. Another advantage is that `String` is implicitly zero-terminated unlike standard dynamic strings, so it can be passed to C libraries without onerous `toStringz`.
