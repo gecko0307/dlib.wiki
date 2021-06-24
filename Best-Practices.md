@@ -197,3 +197,5 @@ string dStr = s;
 assert(dStr == "hello, world!");
 s.free();
 ```
+
+It also uses SSO (short string optimization), so that strings of less than 128 bytes (not Unicode codepoints) live entirely on the stack and don't allocate memory.
