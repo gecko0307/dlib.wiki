@@ -16,7 +16,7 @@ dlib 2.0 will consist of several API layers:
 1. `dcore` - `betterC`-compliant low-level API, a minimal standard library replacement with I/O, math, data manipulation, etc
 2. `dlib2` - `@nogc` API with high-level features. 
 3. `dlib` - classic dlib 0.x/1.x API. As much functionality as possible will go to `dcore` and `dlib2`, this API will be only for backwards compatibility.
-4. Probably `dlib3` - a home for experimental/optional features.
+4. Probably `dlib3` - a home for experimental/optional features:
    - New image decoder based on [stb](https://github.com/Temtaime/stb) which is faster than dlib's native decoders
    - GPU acceleration for image filters via OpenCL
    - Real-time 2D canvas with vector shapes and text.
