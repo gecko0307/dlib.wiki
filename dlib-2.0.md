@@ -11,10 +11,12 @@ dlib 2.0 is the successor of dlib 0.x/1.x. It will have more thoroughly thought 
 * dlib aimed to be backward-compatible as much as possible. As a result, too many trade-offs accumulated over time while adding new features, and the code became not very consistent.
 * dlib was initially created to separate common code from special case code. This requires choosing a set of common features between standards (APIs, file formats, protocols, etc). But standards are evolving, and in general it's not possible to predict whether these "common denominators" will be preserved in future. An example is Posix - it was a reference system standard making cross-platform applications possible for ages, but this is not the case anymore (consider Android, WebAssembly). The entire approach of writing libraries for desktop software should be rethought, or there will be a risk to fall behind modern tech. One possible way is to write totally new abstractions instead of keeping a logical connection between an interface and implementation.
 
-## Architecture proposal
+## Architecture
 dlib 2.0 will consist of several API layers:
 1. `dcore` - `betterC`-compliant low-level API, a minimal standard library replacement with I/O, math, data manipulation, etc
-2. `dlib2` - `@nogc` API with high-level features. 
+  - TODO: feature list
+2. `dlib2` - `@nogc` API with high-level features.
+  - TODO: feature list
 3. `dlib` - classic dlib 0.x/1.x API. As much functionality as possible will go to `dcore` and `dlib2`, this API will be only for backwards compatibility.
 4. `dlib3` - a home for experimental/optional features:
    - New image decoder based on [stb](https://github.com/Temtaime/stb) which is faster than dlib's native decoders
