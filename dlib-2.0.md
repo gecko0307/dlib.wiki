@@ -19,7 +19,7 @@ dlib 2.0 will consist of several API layers:
 4. Probably `dlib3` - a home for experimental/optional features:
    - New image decoder based on [stb](https://github.com/Temtaime/stb) which is faster than dlib's native decoders
    - GPU acceleration for image filters via OpenCL
-   - Real-time 2D canvas with vector shapes and text.
+   - Real-time 2D canvas with vector shapes and text (based on Vulkan or WebGPU)
 
 ## Platform support
 dlib 2.0 will support at least Unix and Windows, x86 and x86_64. There is possibility of ARM/Android support for `dcore`. 
