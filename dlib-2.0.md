@@ -1,9 +1,6 @@
 > dlib 2.0 is currently at conceptual planning stage. Prototyping will continue as soon as the list of features will be defined.
 
-dlib 2.0 is the successor of dlib 0.x/1.x. It will have more thoroughly thought out architecture and more lower-level features. It will address most of the drawbacks of classic dlib, including:
-* Incompatibility with `@nogc` and `betterC`
-* Dependency on Phobos
-* Mixed GC and GC-free code.
+dlib 2.0 is the successor of dlib 0.x/1.x. It will have more thoroughly thought out architecture and more lower-level features. 
 
 ## Premises
 * D community is embracing `@nogc`. New libraries should be usable together, and so they should be based on the same constraints and idioms. dlib 0.x/1.x historically went its own unique way without considering the ecosystem.
@@ -11,7 +8,13 @@ dlib 2.0 is the successor of dlib 0.x/1.x. It will have more thoroughly thought 
 * dlib aimed to be backward-compatible as much as possible. As a result, too many trade-offs accumulated over time while adding new features, and the code became not very consistent.
 * dlib was initially created to separate common code from special case code. This requires choosing a set of common features between standards (APIs, file formats, protocols, etc). But standards are evolving, and in general it's not possible to predict whether these "common denominators" will be preserved in future. An example is Posix - it was a reference system standard making cross-platform applications possible for ages, but this is not the case anymore (consider Android, WebAssembly). The entire approach of writing libraries for desktop software should be rethought, or there will be a risk to fall behind modern tech. One possible way is to write totally new abstractions instead of keeping a logical connection between an interface and implementation.
 
-## Architecture
+## Principles (WIP)
+dlib 2.0 should address most of the drawbacks of classic dlib, including:
+* Incompatibility with `@nogc` and `betterC`
+* Dependency on Phobos. dlib should implement the most basic functionality in platform-independent manner, and only use Phobos when there's no other way
+* Mixed GC and GC-free code. There should be separate layers for `betterC`, `@nogc` and GC-dependent functionality
+
+## API structure
 dlib 2.0 will consist of several API layers:
 1. `dcore` - `betterC`-compliant low-level API, a minimal standard library replacement. Supposed to work on any platform, including WebAssembly.
    - Dynamic memory allocation (if available for target platform)
