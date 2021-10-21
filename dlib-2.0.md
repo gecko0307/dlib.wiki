@@ -16,7 +16,7 @@ dlib 2.0 should address most of the drawbacks of classic dlib, including:
 
 ## API structure
 dlib 2.0 will consist of several API layers:
-1. `dcore` - `betterC`-compliant low-level API, a minimal standard library replacement. Supposed to work on any platform, including WebAssembly.
+1. `dcore` - `betterC`-compliant low-level API, a minimal standard library replacement. Completely standalone. (TODO: should it support bare metal/WebAssembly?)
    - Dynamic memory allocation (if available for target platform)
    - Standard I/O, pipelines (if available for target platform)
    - Basic filesystem (if available for target platform)
