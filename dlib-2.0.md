@@ -38,7 +38,4 @@ dlib 2.0 will consist of several API layers:
    - Real-time 2D canvas with vector shapes and text (based on Vulkan or WebGPU)
 
 ## Platform support
-dlib 2.0 will support at least Unix and Windows, x86 and x86_64. There is possibility of ARM/Android support for `dcore`. 
-
-Some unresolved issues:
-* Should all platform-specific code be kept in `dcore`? If so, is it feasible to make it independent from Phobos, maintaining own system API bindings?
+dlib 2.0 will support at least Unix and Windows, x86 and x86_64. There is possibility of ARM/Android support for `dcore`.
