@@ -16,14 +16,14 @@ dlib 2.0 should address most of the drawbacks of classic dlib, including:
 
 ## API structure
 dlib 2.0 will consist of several API layers:
-1. `dcore` - `betterC`-compliant low-level API, a minimal standard library replacement. Completely standalone. (TODO: should it support bare metal/WebAssembly?)
+1. `dcore` - `betterC`-compliant low-level API, a minimal standard library replacement. Completely standalone (TODO: should it support bare metal/WebAssembly/ARM?)
    - Dynamic memory allocation (if available for target platform)
    - Standard I/O, pipelines (if available for target platform)
    - Basic filesystem (if available for target platform)
    - Portable math (use `core.stdc.math` if available for target platform)
    - Linear algebra
    - Basic containers: dynamic array, dictionary, string
-2. `dlib2` - `@nogc` object-oriented API with high-level features.
+2. `dlib2` - `@nogc` object-oriented API with high-level features. Serves as an abstract interface for system APIs. Will support at least Unix and Windows. Based on `dcore` and `@nogc` parts of Phobos.
    - Streams
    - Multithreading
    - Abstract filesystem
@@ -31,8 +31,8 @@ dlib 2.0 will consist of several API layers:
    - Audio processing
    - JSON
    - Networking
-3. `dlib` - classic dlib 0.x/1.x API. As much functionality as possible will go to `dcore` and `dlib2`, this API will be only for backwards compatibility.
-4. `dlib3` - a home for experimental/optional features:
+3. `dlib` - classic dlib 0.x/1.x API. As much functionality as possible will go to `dcore` and `dlib2`, this API will be only for backwards compatibility. Based on `dcore`, `dlib2` and Phobos.
+4. `dlib3` - a home for experimental/optional features.
    - New image decoder based on [stb](https://github.com/Temtaime/stb) which is faster than dlib's native decoders
    - GPU acceleration for image filters via OpenCL
    - Real-time 2D canvas with vector shapes and text (based on Vulkan or WebGPU)
