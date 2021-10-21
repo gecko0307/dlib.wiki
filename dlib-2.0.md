@@ -3,8 +3,7 @@
 dlib 2.0 is the successor of dlib 0.x/1.x. It will have more thoroughly thought out architecture and more lower-level features. 
 
 ## Premises
-* D community is embracing `@nogc`. New libraries should be usable together, and so they should be based on the same constraints and idioms. dlib 0.x/1.x historically went its own unique way without considering the ecosystem.
-* "dlib way" should be rethought. It began as a methodology to write self-contained code and reduce SPOF risks, but these ideas were never formulated as a set of strict principles. dlib aimed to provide solutions for specific problems instead of versatile frameworks in which users would implement their own solutions.
+* D community is embracing `@nogc` and `betterC`. New libraries should be usable together, and so they should be based on the same constraints and idioms. dlib 0.x/1.x historically went its own unique way without considering the ecosystem.
 * dlib aimed to be backward-compatible as much as possible. As a result, too many trade-offs accumulated over time while adding new features, and the code became not very consistent.
 
 ## Principles (WIP)
