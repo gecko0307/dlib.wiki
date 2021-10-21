@@ -13,7 +13,7 @@ dlib 2.0 should address most of the drawbacks of classic dlib, including:
 * Dependency on Phobos. dlib should implement the most basic functionality in platform-independent manner, and only use Phobos when there's no other way
 * Mixed GC-dependent and GC-free code. There should be separate layers for `betterC`, `@nogc` and GC-dependent functionality
 
-Because classes require druntime and significant background work implicitly added by the compiler, all OOP features should also be separated. The library will consist of several layers, from lowest possible level (`betterC`) to runtime-dependent. Each layer is based on previous.
+Because classes require druntime and significant background work implicitly added by the compiler, all OOP features should also be separated. The library will consist of several layers, from lowest possible level (`betterC`) to runtime-dependent, where each layer is based on previous.
 
 TODO: memory management policy
 
