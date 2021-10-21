@@ -14,6 +14,8 @@ dlib 2.0 should address most of the drawbacks of classic dlib, including:
 * Dependency on Phobos. dlib should implement the most basic functionality in platform-independent manner, and only use Phobos when there's no other way
 * Mixed GC and GC-free code. There should be separate layers for `betterC`, `@nogc` and GC-dependent functionality
 
+Because classes require druntime and significant background work implicitly added by the compiler, all OOP features should also be separated. The library will consist of several layers, from lowest possible level (`betterC`) to runtime-dependent.
+
 ## API structure
 dlib 2.0 will consist of several API layers:
 1. `dcore` - `betterC`-compliant low-level API, a minimal standard library replacement. Completely standalone (TODO: should it support bare metal/WebAssembly/ARM?)
