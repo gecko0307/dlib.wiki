@@ -15,6 +15,8 @@ dlib 2.0 should address most of the drawbacks of classic dlib, including:
 
 Because classes require druntime and significant background work implicitly added by the compiler, all OOP features should also be separated. The library will consist of several layers, from lowest possible level (`betterC`) to runtime-dependent. Each layer is based on previous.
 
+TODO: memory management policy
+
 ## API structure
 dlib 2.0 will consist of several API layers:
 1. `dcore` - `betterC`-compliant low-level API, a minimal standard library replacement. Completely standalone (TODO: should it support bare metal/WebAssembly/ARM?)
