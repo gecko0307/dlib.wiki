@@ -13,10 +13,19 @@ dlib 2.0 is the successor of dlib 0.x/1.x. It will have more thoroughly thought 
 
 ## Architecture
 dlib 2.0 will consist of several API layers:
-1. `dcore` - `betterC`-compliant low-level API, a minimal standard library replacement with I/O, math, data manipulation, etc
-   - Portable math
-2. `dlib2` - `@nogc` API with high-level features.
-   - TODO: feature list
+1. `dcore` - `betterC`-compliant low-level API, a minimal standard library replacement. Supposed to work on any platform, including WebAssembly.
+   - Dynamic memory allocation (if available for target platform)
+   - Standard I/O, pipelines (if available for target platform)
+   - Basic filesystem (if available for target platform)
+   - Portable math (use `core.stdc.math` if available for target platform)
+   - Linear algebra
+   - Basic containers: dynamic array, dictionary, string
+2. `dlib2` - `@nogc` object-oriented API with high-level features.
+   - Streams
+   - Multithreading
+   - Abstract filesystem
+   - Image processing
+   - Audio processing
 3. `dlib` - classic dlib 0.x/1.x API. As much functionality as possible will go to `dcore` and `dlib2`, this API will be only for backwards compatibility.
 4. `dlib3` - a home for experimental/optional features:
    - New image decoder based on [stb](https://github.com/Temtaime/stb) which is faster than dlib's native decoders
@@ -28,5 +37,3 @@ dlib 2.0 will support at least Unix and Windows, x86 and x86_64. There is possib
 
 Some unresolved issues:
 * Should all platform-specific code be kept in `dcore`? If so, is it feasible to make it independent from Phobos, maintaining own system API bindings?
-* Should `dcore` support WebAssembly? How necessary abstractions and trade-offs will affect user code? We shoudn't make the library harder to use just to support an experimental platform.
-
