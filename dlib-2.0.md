@@ -3,7 +3,7 @@
 dlib 2.0 is the successor of dlib 0.x/1.x. It will have more thoroughly thought out architecture and more lower-level features. 
 
 ## Premises
-* D community is embracing `@nogc` and `betterC`. New libraries should be usable together, and so they should be based on the same constraints and idioms. dlib 0.x/1.x historically went its own unique way without considering the ecosystem.
+* dlib 0.x/1.x historically went its own unique way without considering the ecosystem. Now D community is embracing `@nogc` and `betterC`. New libraries should be usable together, and so they should be based on the same constraints and idioms.
 * dlib 0.x/1.x aims to be backward-compatible as much as possible. As a result, too many trade-offs accumulated over time while adding new features, and the code became not very consistent. GC-free and GC-dependent functions are mixed together.
 * dlib 0.x/1.x requires too much understanding of its internals from user. There are parts that "just work", but some parts often work in counter-intuitive way, or require some arcane boilerplate code which make them not very pleasant to use (for examle, `dlib.filesystem.stdfs` or `dlib.network`).
 
