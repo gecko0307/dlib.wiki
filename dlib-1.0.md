@@ -17,4 +17,4 @@ Todo list for dlib 1.0:
 - [x] `PixelFormat` -> `IntegerPixelFormat`
 - [x] Remove deprecated modules
 - [x] Migrate to GitHub Actions for CI
-- [ ] Achieve at least 50% coverage
+- [x] Achieve at least 50% coverage
