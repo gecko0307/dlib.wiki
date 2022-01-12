@@ -2,18 +2,18 @@
 dlib is a collection of native D language libraries that implement common functionality (read below about our definition of "common"). It is useful for various higher-level projects - such as game engines, rendering pipelines and multimedia applications.
 
 Currently dlib contains the following packages:
-* [dlib.core](http://gecko0307.github.io/dlib/docs/dlib/core.html) - modules that are widely used by other packages
-* [dlib.memory](http://gecko0307.github.io/dlib/docs/dlib/memory.html) - allocators and memory management functions
-* [dlib.container](http://gecko0307.github.io/dlib/docs/dlib/container.html) - containers and data structures
-* [dlib.filesystem](http://gecko0307.github.io/dlib/docs/dlib/filesystem.html) - abstract FS interface and its implementations for Windows and POSIX filesystems
-* [dlib.math](http://gecko0307.github.io/dlib/docs/dlib/math.html) - linear algebra and numerical analysis (vectors, matrices, quaternions, etc.)
-* [dlib.geometry](http://gecko0307.github.io/dlib/docs/dlib/geometry.html) - computational geometry (ray casting, primitives, intersection, etc.)
-* [dlib.image](http://gecko0307.github.io/dlib/docs/dlib/image.html) - image processing (filters, color correction, FFT, HDRI, graphics formats I/O, support for 8 and 16-bit RGBA buffers and floating point operations)
-* [dlib.audio](http://gecko0307.github.io/dlib/docs/dlib/audio.html) - sound processing (synthesizers, audio formats I/O)
-* [dlib.network](http://gecko0307.github.io/dlib/docs/dlib/network.html) - networking and web functionality
-* [dlib.serialization](http://gecko0307.github.io/dlib/docs/dlib/serialization.html) - data serialization
-* [dlib.coding](http://gecko0307.github.io/dlib/docs/dlib/coding.html) - data coding and compression algorithms
-* [dlib.text](http://gecko0307.github.io/dlib/docs/dlib/text.html) - text processing
+* [dlib.core](https://gecko0307.github.io/dlib/docs/dlib/core.html) - modules that are widely used by other packages
+* [dlib.memory](https://gecko0307.github.io/dlib/docs/dlib/memory.html) - allocators and memory management functions
+* [dlib.container](https://gecko0307.github.io/dlib/docs/dlib/container.html) - containers and data structures
+* [dlib.filesystem](https://gecko0307.github.io/dlib/docs/dlib/filesystem.html) - abstract FS interface and its implementations for Windows and POSIX filesystems
+* [dlib.math](https://gecko0307.github.io/dlib/docs/dlib/math.html) - linear algebra and numerical analysis (vectors, matrices, quaternions, etc.)
+* [dlib.geometry](https://gecko0307.github.io/dlib/docs/dlib/geometry.html) - computational geometry (ray casting, primitives, intersection, etc.)
+* [dlib.image](https://gecko0307.github.io/dlib/docs/dlib/image.html) - image processing (filters, color correction, FFT, HDRI, graphics formats I/O, support for 8 and 16-bit RGBA buffers and floating point operations)
+* [dlib.audio](https://gecko0307.github.io/dlib/docs/dlib/audio.html) - sound processing (synthesizers, audio formats I/O)
+* [dlib.network](https://gecko0307.github.io/dlib/docs/dlib/network.html) - networking and web functionality
+* [dlib.serialization](https://gecko0307.github.io/dlib/docs/dlib/serialization.html) - data serialization
+* [dlib.coding](https://gecko0307.github.io/dlib/docs/dlib/coding.html) - data coding and compression algorithms
+* [dlib.text](https://gecko0307.github.io/dlib/docs/dlib/text.html) - text processing
 
 ### Philosophy behind the project
 Why dlib? Read the [[Rationale]]. There's also [[FAQ]] that explains dlib's design decisions.
