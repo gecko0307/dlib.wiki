@@ -19,7 +19,7 @@ TODO: memory management policy
 
 ## API structure
 dlib 2.0 will consist of several API layers:
-1. `dcore` - `betterC`-compliant low-level API, a minimal standard library replacement. Completely standalone (TODO: should it support bare metal/WebAssembly/ARM?)
+1. `dcore` - `betterC`-compliant low-level procedural API, a minimal standard library replacement. Completely standalone (TODO: should it support bare metal/WebAssembly/ARM?)
    - Dynamic memory allocation (if available for target platform)
    - Standard I/O, pipelines (if available for target platform)
    - Basic filesystem (if available for target platform)
