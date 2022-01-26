@@ -23,7 +23,7 @@ dlib 2.0 will consist of several API layers:
    - Dynamic memory allocation (if available for target platform)
    - Standard I/O, pipelines (if available for target platform)
    - Basic filesystem (if available for target platform)
-   - Portable math (use `core.stdc.math` if available for target platform)
+   - Portable math
    - Linear algebra
    - Basic containers: dynamic array, dictionary, string
 2. `dlib2` - `@nogc` object-oriented API with high-level features. Serves as an abstract interface for system APIs. Will support at least Unix and Windows. Based on `dcore` and `@nogc` parts of Phobos.
