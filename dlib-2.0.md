@@ -1,5 +1,3 @@
-> dlib 2.0 is currently at conceptual planning stage. Prototyping will continue as soon as the list of features will be defined.
-
 dlib 2.0 is the successor of dlib 0.x/1.x. It will have more thoroughly thought out architecture and more lower-level features. 
 
 ## Premises
@@ -8,10 +6,10 @@ dlib 2.0 is the successor of dlib 0.x/1.x. It will have more thoroughly thought 
 * dlib 0.x/1.x requires too much understanding of its internals from user. There are parts that "just work", but some parts often work in counter-intuitive way, or require some arcane boilerplate code which make them not very pleasant to use (for examle, `dlib.filesystem.stdfs` or `dlib.network`).
 
 ## Principles (WIP)
-dlib 2.0 should address most of the drawbacks of classic dlib, including:
+dlib 2.0 will address most of the drawbacks of classic dlib, including:
 * Incompatibility with `@nogc` and `betterC`
-* Dependency on Phobos. dlib should implement the most basic functionality in platform-independent manner, and only use Phobos when there's no other way
-* Mixed GC-dependent and GC-free code. There should be separate layers for `betterC`, `@nogc` and GC-dependent functionality
+* Dependency on Phobos. dlib will implement the most basic functionality in platform-independent manner, and only use Phobos when there's no other choise
+* Mixed GC-dependent and GC-free code. There will be separate layers for `betterC`, `@nogc` and GC-dependent functionality.
 
 Because classes require druntime and significant background work implicitly added by the compiler, all OOP features should also be separated. The library will consist of several layers, from lowest possible level (`betterC`) to runtime-dependent, where each layer is based on previous.
 
