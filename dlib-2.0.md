@@ -1,4 +1,4 @@
-dlib 2.0 is the successor of dlib 0.x/1.x. It will have more thoroughly thought out architecture and more lower-level features. 
+dlib 2.0 is the successor of dlib 1.x. It will have more thoroughly thought out architecture and more lower-level features. 
 
 ## Premises
 * dlib 0.x/1.x historically went its own unique way without considering the ecosystem. Now D community is embracing `@nogc` and `betterC`. New libraries should be usable together, and so they should be based on the same constraints and idioms.
