@@ -6,7 +6,7 @@ dlib is:
 dlib is **NOT**:
 * a complete application development framework. It doesn't include GUI, window management, input handling, etc, because there are enought popular libraries for that;
 * a second standard library. We try to keep Phobos dependency low due to our memory management policy, but turning dlib into a `betterC` library or some sort of Phobos replacement is not our goal;
-* a game engine. Instead, it provides core functionality for building one;
+* a game/graphics engine. Instead, it provides core functionality for building one;
 * an experimenting ground. We don't invent new ideas, we only make efficient implementations.
 
 Our general principle is the following: if some concept is well-defined and has time-proven way of implementation, then this concept is considered "common" and may be included to dlib. If, on the contrary, something has no "right way" of doing it, then it considered "not common". In this case everyone should be free to experiment and make their own decisions - dlib will stay away from that.
