@@ -167,7 +167,7 @@ dlib provides GC-free alternatives to D's native dynamic and associative arrays 
 ```d
 import dlib.container.array;
 
-DynamicArray!int a;
+Array!int a;
 a ~= 10;
 a ~= [11, 12, 13];
 foreach(i, ref v; a)
