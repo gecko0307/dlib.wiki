@@ -186,7 +186,7 @@ Delete(d);
 ```
 
 ### Strings
-dlib has its own string object which doesn't use GC. It uses UTF-8 and is compatible with native `string` type.
+dlib has its own mutable string object which doesn't use GC. It uses UTF-8 and is compatible with native `string` type.
 ```d
 import dlib.text.str;
 
