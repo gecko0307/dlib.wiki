@@ -30,6 +30,7 @@ dlib 2.0 will consist of several API layers:
    - Audio processing
    - JSON
    - Networking
+   - C library binding framework
    - Raycasting engine ([dray](https://github.com/gecko0307/dray) port?)
 3. `dlib` - classic dlib 0.x/1.x API. As much functionality as possible will go to `dcore` and `dlib2`, this API will be only for backwards compatibility. Based on `dcore`, `dlib2` and Phobos.
 4. `dlib3` - a home for experimental/optional features.
