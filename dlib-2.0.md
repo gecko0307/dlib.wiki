@@ -15,7 +15,7 @@ Because classes require druntime and significant background work implicitly adde
 
 ## API structure
 dlib 2.0 will consist of several API layers:
-1. `dcore` - `betterC`-compliant low-level procedural API, a minimal standard library replacement. Completely standalone. Possible support for bare metal/WebAssembly/ARM.
+1. `dcore` - `betterC`-compliant low-level procedural API, a minimal standard library replacement. Completely standalone. Support for bare metal/WebAssembly/ARM.
    - Dynamic memory allocation (if available for target platform)
    - Standard I/O, pipelines (if available for target platform)
    - Basic filesystem (if available for target platform)
