@@ -38,5 +38,10 @@ dlib 2.0 will consist of several API layers:
    - GPU acceleration for image filters via OpenCL
    - Real-time 2D canvas with vector shapes and text (based on Vulkan or, better, WebGPU).
 
+## Math library
+`dcore` provides its own math package, `dcore.math`. Its purpose is to implement all standard math functions in a portable manner, if they are not available for the target platform. It makes a compile-time choise between available implementations (`std.math`, libc math, LLVM intrinsics), so the user will always get the most efficient ones.
+
+If LDC is used to compile the library, LLVM intrinsics are used extensively (where applicable). Otherwise, `std.math` is preferred if `FreeStanding` or `NoPhobos` version flags are not present. In `NoPhobos` mode C functions are used. In `FreeStanding` mode the library falls back to built-in portable implementations.
+
 ## Memory Management
 TODO
