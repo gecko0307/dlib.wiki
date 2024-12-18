@@ -45,3 +45,6 @@ If LDC is used to compile the library, LLVM intrinsics are used extensively (whe
 
 ## Memory Management
 TODO
+
+## WebAssembly support status
+`dcore` already supports WASM. A number of JS functions are required on browser side: there will be an implementation ready to include into user projects.
