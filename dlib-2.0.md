@@ -31,7 +31,6 @@ dlib 2.0 will consist of several API layers:
    - JSON
    - Networking
    - C library binding framework
-   - Raycasting engine ([dray](https://github.com/gecko0307/dray) port?)
 3. `dlib` - classic dlib 0.x/1.x API. As much functionality as possible will go to `dcore` and `dlib2`, this API will be only for backwards compatibility. Based on `dcore`, `dlib2` and Phobos.
 4. `dlib3` - a home for experimental/optional features.
    - New image decoder based on [stb](https://github.com/Temtaime/stb) which is faster than dlib's native decoders. Ideally stb_image should be ported to D for better portability and ease of use
