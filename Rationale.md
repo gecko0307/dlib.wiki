@@ -1,5 +1,5 @@
 dlib is:
-* a collection of general-purpose libraries that implement well-known standards and commonly used functionality;
+* a collection of modules that implement well-known standards and commonly used functionality;
 * a set of tools for writing multimedia applications. It can be used (and is known to be used) as a math library and texture loader for game engines, or a prototyping platform for Computer Science research;
 * a set of tools for writing GC-free applications. If the garbage collector is what stops you from using D, you may consider using dlib and follow its [[best practices|Best Practices]]. You'll be surprised how compact and clean GC-free code can be.
 
