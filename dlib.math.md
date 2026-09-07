@@ -16,6 +16,5 @@ dlib.math brings vector and matrix types to D, as well as some numerical analysi
 * [[dlib.math.combinatorics|dlib.math.combinatorics]] - combinatorics
 * [[dlib.math.diff|dlib.math.diff]] - automatic differentiation
 * [[dlib.math.fft|dlib.math.fft]] - fast Fourier transform
-* [[dlib.math.sse|dlib.math.sse]] - SSE-based optimizations for some commonly used vector and matrix operations
 * [[dlib.math.utils|dlib.math.utils]] - utility math functions.
 * [[dlib.math.hof|dlib.math.hof]] - higer-order functions (that is, functions that take other functions as arguments and return a function as a result)
